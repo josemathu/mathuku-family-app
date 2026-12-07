@@ -4,8 +4,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <meta name="theme-color" content="#080808">
+<meta name="description" content="Mathuku Family - United in Love, Strengthened by Faith">
+
 <title>Mathuku Family</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./mathuku-icon-192.png">
+<link rel="apple-touch-icon" href="./mathuku-icon-192.png">
 
 <style>
 * {
@@ -117,6 +124,22 @@ main {
   margin-top: 7px;
 }
 
+.install-area {
+  text-align: center;
+  padding: 10px 18px 25px;
+}
+
+.install-button {
+  background: #d6a632;
+  color: #080808;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
 footer {
   background: #080808;
   color: #bbb;
@@ -205,6 +228,12 @@ footer {
 
 </main>
 
+<div class="install-area">
+  <button id="installButton" class="install-button" hidden>
+    Install Mathuku Family App
+  </button>
+</div>
+
 <footer>
   <p class="gold">MATHUKU FAMILY</p>
   <p style="margin-top:8px">
@@ -218,6 +247,34 @@ footer {
 <script>
 function openSection(section) {
   alert(section + " section coming soon!");
+}
+
+let installPrompt;
+
+const installButton = document.getElementById("installButton");
+
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+  installButton.hidden = false;
+});
+
+installButton.addEventListener("click", async () => {
+  if (!installPrompt) return;
+
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+
+  installPrompt = null;
+  installButton.hidden = true;
+});
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Mathuku Family is ready"))
+      .catch(error => console.error("Service worker error:", error));
+  });
 }
 </script>
 
