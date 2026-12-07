@@ -1,12 +1,12 @@
 
-const CACHE_NAME = "mathuku-family-v1";
+const CACHE_NAME = "mathuku-family-v2";
 
 const FILES_TO_CACHE = [
   "./",
   "./index.html",
   "./manifest.json",
-  "./mathuku-icon-192.png",
-  "./mathuku-icon-512.png"
+  "./mathuku-icon-192(1).png",
+  "./mathuku-icon-512(1).png"
 ];
 
 self.addEventListener("install", event => {
@@ -43,7 +43,11 @@ self.addEventListener("fetch", event => {
         }
         return response;
       })
-      .catch(() => caches.match(event.request)
-        .then(response => response || caches.match("./index.html")))
+      .catch(() =>
+        caches.match(event.request)
+          .then(response =>
+            response || caches.match("./index.html")
+          )
+      )
   );
 });
