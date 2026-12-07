@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<title>Mathuku Family</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #171717;
+}
+
+header {
+  background: #080808;
+  color: white;
+  padding: 22px 18px;
+  border-bottom: 3px solid #d6a632;
+}
+
+.brand {
+  color: #e6b947;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.motto {
+  font-size: 11px;
+  margin-top: 6px;
+  color: #eee;
+  letter-spacing: 1px;
+}
+
+.welcome {
+  background: linear-gradient(135deg,#111,#292015);
+  color: white;
+  margin: 18px;
+  padding: 25px 20px;
+  border-radius: 15px;
+  border: 1px solid #b88b2c;
+}
+
+.welcome h2 {
+  color: #f1c65b;
+  margin-bottom: 10px;
+}
+
+.welcome p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+main {
+  padding: 0 18px 30px;
+}
+
+.section-title {
+  margin: 25px 0 15px;
+  font-size: 19px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 13px;
+}
+
+.card {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 7px #0000000a;
+  cursor: pointer;
+}
+
+.card .emoji {
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  color: #777;
+  font-size: 11px;
+}
+
+.card:active {
+  border-color: #d6a632;
+}
+
+.notice {
+  background: white;
+  padding: 17px;
+  border-radius: 12px;
+  margin-top: 14px;
+  border-left: 4px solid #d6a632;
+}
+
+.notice p {
+  color: #666;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+footer {
+  background: #080808;
+  color: #bbb;
+  text-align: center;
+  padding: 22px 12px;
+  font-size: 12px;
+}
+
+.gold {
+  color: #d6a632;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">MATHUKU FAMILY</div>
+  <div class="motto">
+    UNITED IN LOVE • STRENGTHENED BY FAITH
+  </div>
+</header>
+
+<section class="welcome">
+  <h2>Welcome to Our Family ❤️</h2>
+  <p>
+    A place where family connects, supports one another,
+    shares memories and grows together in love and faith.
+  </p>
+</section>
+
+<main>
+
+  <h2 class="section-title">Family Dashboard</h2>
+
+  <div class="dashboard">
+
+    <div class="card" onclick="openSection('Family Members')">
+      <div class="emoji">👨‍👩‍👧‍👦</div>
+      <h3>Family Members</h3>
+      <p>Our family directory</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Events')">
+      <div class="emoji">📅</div>
+      <h3>Family Events</h3>
+      <p>Meetings and ceremonies</p>
+    </div>
+
+    <div class="card" onclick="openSection('Contributions')">
+      <div class="emoji">💰</div>
+      <h3>Contributions</h3>
+      <p>Family support and giving</p>
+    </div>
+
+    <div class="card" onclick="openSection('Announcements')">
+      <div class="emoji">📢</div>
+      <h3>Announcements</h3>
+      <p>Important family updates</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Chat')">
+      <div class="emoji">💬</div>
+      <h3>Family Chat</h3>
+      <p>Connect with relatives</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Gallery')">
+      <div class="emoji">📸</div>
+      <h3>Family Gallery</h3>
+      <p>Photos and memories</p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">Family Noticeboard</h2>
+
+  <div class="notice">
+    <strong>❤️ Together We Are Stronger</strong>
+    <p>
+      Let us remain united in love, prayer, support
+      and commitment to our family.
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  <p class="gold">MATHUKU FAMILY</p>
+  <p style="margin-top:8px">
+    United in Love • Strengthened by Faith
+  </p>
+  <p style="margin-top:8px">
+    © 2026 Mathuku Family
+  </p>
+</footer>
+
+<script>
+function openSection(section) {
+  alert(section + " section coming soon!");
+}
+</script>
+
+</body>
+</html>
