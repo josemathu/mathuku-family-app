@@ -1,5 +1,6 @@
 
 {
+  "id": "./",
   "name": "Mathuku Family",
   "short_name": "Mathuku",
   "description": "United in Love, Strengthened by Faith",
@@ -11,12 +12,12 @@
   "theme_color": "#080808",
   "icons": [
     {
-      "src": "./mathuku-icon-192.png",
+      "src": "./mathuku-icon-192(1).png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "./mathuku-icon-512.png",
+      "src": "./mathuku-icon-512(1).png",
       "sizes": "512x512",
       "type": "image/png"
     }
