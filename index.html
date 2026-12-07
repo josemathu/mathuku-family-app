@@ -320,9 +320,18 @@ signOutButton.addEventListener("click", async () => {
 });
 
 try {
-  await getRedirectResult(auth);
+  const result = await getRedirectResult(auth);
+
+  if (result && result.user) {
+    authStatus.textContent =
+      "Welcome " + result.user.email;
+  }
+
 } catch (error) {
-  authStatus.textContent = "Sign-in error: " + error.message;
+  console.error("Google redirect error:", error);
+
+  authStatus.textContent =
+    "Sign-in error: " + error.code + " - " + error.message;
 }
 
 onAuthStateChanged(auth, user => {
