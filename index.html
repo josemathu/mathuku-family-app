@@ -1,11 +1,284 @@
 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080808">
+<meta name="description" content="Mathuku Family - United in Love, Strengthened by Faith">
+<title>Mathuku Family</title>
+
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" type="image/png" href="./mathuku-icon-192(1).png">
+<link rel="apple-touch-icon" href="./mathuku-icon-192(1).png">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  color: #171717;
+}
+
+header {
+  background: #080808;
+  color: white;
+  padding: 22px 18px;
+  border-bottom: 3px solid #d6a632;
+}
+
+.brand {
+  color: #e6b947;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.motto {
+  font-size: 11px;
+  margin-top: 6px;
+  color: #eee;
+  letter-spacing: 1px;
+}
+
+.auth-area {
+  background: white;
+  margin: 18px;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+}
+
+.auth-area h2 {
+  margin-bottom: 10px;
+  color: #171717;
+}
+
+.auth-area p {
+  font-size: 13px;
+  color: #666;
+  margin-bottom: 15px;
+  line-height: 1.5;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 13px;
+  border: none;
+  border-radius: 8px;
+  background: #d6a632;
+  color: #080808;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+#authStatus {
+  font-size: 13px;
+  margin-top: 12px;
+  color: #555;
+  overflow-wrap: anywhere;
+}
+
+.welcome {
+  background: linear-gradient(135deg,#111,#292015);
+  color: white;
+  margin: 18px;
+  padding: 25px 20px;
+  border-radius: 15px;
+  border: 1px solid #b88b2c;
+}
+
+.welcome h2 {
+  color: #f1c65b;
+  margin-bottom: 10px;
+}
+
+.welcome p {
+  line-height: 1.6;
+  font-size: 14px;
+}
+
+main { padding: 0 18px 30px; }
+
+.section-title {
+  margin: 25px 0 15px;
+  font-size: 19px;
+}
+
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(2,1fr);
+  gap: 13px;
+}
+
+.card {
+  background: white;
+  padding: 20px 12px;
+  border-radius: 12px;
+  text-align: center;
+  border: 1px solid #e5e5e5;
+  box-shadow: 0 2px 7px #0000000a;
+  cursor: pointer;
+}
+
+.card .emoji {
+  font-size: 29px;
+  margin-bottom: 10px;
+}
+
+.card h3 { font-size: 14px; margin-bottom: 6px; }
+.card p { color: #777; font-size: 11px; }
+.card:active { border-color: #d6a632; }
+
+.notice {
+  background: white;
+  padding: 17px;
+  border-radius: 12px;
+  margin-top: 14px;
+  border-left: 4px solid #d6a632;
+}
+
+.notice p {
+  color: #666;
+  font-size: 13px;
+  margin-top: 7px;
+}
+
+.install-area {
+  text-align: center;
+  padding: 10px 18px 25px;
+}
+
+.install-button {
+  background: #d6a632;
+  color: #080808;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 22px;
+  font-weight: bold;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+footer {
+  background: #080808;
+  color: #bbb;
+  text-align: center;
+  padding: 22px 12px;
+  font-size: 12px;
+}
+
+.gold { color: #d6a632; }
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="brand">MATHUKU FAMILY</div>
+  <div class="motto">UNITED IN LOVE • STRENGTHENED BY FAITH</div>
+</header>
+
+<section class="auth-area">
+  <h2>Family Member Sign In</h2>
+  <p>Sign in with your Google account to continue to Mathuku Family.</p>
+
+  <button id="googleButton" class="auth-button">
+    Sign in with Google
+  </button>
+
+  <button id="signOutButton" class="auth-button" hidden>
+    Sign Out
+  </button>
+
+  <div id="authStatus">Checking sign-in status...</div>
+</section>
+
+<section class="welcome">
+  <h2>Welcome to Our Family ❤️</h2>
+  <p>
+    A place where family connects, supports one another,
+    shares memories and grows together in love and faith.
+  </p>
+</section>
+
+<main>
+  <h2 class="section-title">Family Dashboard</h2>
+
+  <div class="dashboard">
+
+    <div class="card" onclick="openSection('Family Members')">
+      <div class="emoji">👨‍👩‍👧‍👦</div>
+      <h3>Family Members</h3>
+      <p>Our family directory</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Events')">
+      <div class="emoji">📅</div>
+      <h3>Family Events</h3>
+      <p>Meetings and ceremonies</p>
+    </div>
+
+    <div class="card" onclick="openSection('Contributions')">
+      <div class="emoji">💰</div>
+      <h3>Contributions</h3>
+      <p>Family support and giving</p>
+    </div>
+
+    <div class="card" onclick="openSection('Announcements')">
+      <div class="emoji">📢</div>
+      <h3>Announcements</h3>
+      <p>Important family updates</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Chat')">
+      <div class="emoji">💬</div>
+      <h3>Family Chat</h3>
+      <p>Connect with relatives</p>
+    </div>
+
+    <div class="card" onclick="openSection('Family Gallery')">
+      <div class="emoji">📸</div>
+      <h3>Family Gallery</h3>
+      <p>Photos and memories</p>
+    </div>
+
+  </div>
+
+  <h2 class="section-title">Family Noticeboard</h2>
+
+  <div class="notice">
+    <strong>❤️ Together We Are Stronger</strong>
+    <p>
+      Let us remain united in love, prayer, support
+      and commitment to our family.
+    </p>
+  </div>
+</main>
+
+<div class="install-area">
+  <button id="installButton" class="install-button" hidden>
+    Install Mathuku Family App
+  </button>
+</div>
+
+<footer>
+  <p class="gold">MATHUKU FAMILY</p>
+  <p style="margin-top:8px">United in Love • Strengthened by Faith</p>
+  <p style="margin-top:8px">© 2026 Mathuku Family</p>
+</footer>
+
 <script type="module">
 import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
 
 import {
   getAuth,
   GoogleAuthProvider,
-  signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
   onAuthStateChanged,
   signOut
 } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
@@ -24,28 +297,16 @@ const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const provider = new GoogleAuthProvider();
 
-provider.setCustomParameters({
-  prompt: "select_account"
-});
-
 const googleButton = document.getElementById("googleButton");
 const signOutButton = document.getElementById("signOutButton");
 const authStatus = document.getElementById("authStatus");
 
 googleButton.addEventListener("click", async () => {
   authStatus.textContent = "Connecting to Google...";
-  googleButton.disabled = true;
-
   try {
-    await signInWithPopup(auth, provider);
-    authStatus.textContent = "Google sign-in successful!";
+    await signInWithRedirect(auth, provider);
   } catch (error) {
-    console.error("Google sign-in error:", error);
-
-    authStatus.textContent =
-      "Sign-in error: " + error.code + " - " + error.message;
-  } finally {
-    googleButton.disabled = false;
+    authStatus.textContent = "Sign-in error: " + error.message;
   }
 });
 
@@ -54,10 +315,24 @@ signOutButton.addEventListener("click", async () => {
     await signOut(auth);
     authStatus.textContent = "You have signed out.";
   } catch (error) {
-    authStatus.textContent =
-      "Sign-out error: " + error.message;
+    authStatus.textContent = "Sign-out error: " + error.message;
   }
 });
+
+try {
+  const result = await getRedirectResult(auth);
+
+  if (result && result.user) {
+    authStatus.textContent =
+      "Welcome " + result.user.email;
+  }
+
+} catch (error) {
+  console.error("Google redirect error:", error);
+
+  authStatus.textContent =
+    "Sign-in error: " + error.code + " - " + error.message;
+}
 
 onAuthStateChanged(auth, user => {
   if (user) {
@@ -65,8 +340,7 @@ onAuthStateChanged(auth, user => {
     googleButton.hidden = true;
     signOutButton.hidden = false;
   } else {
-    authStatus.textContent =
-      "Please sign in with your Google account.";
+    authStatus.textContent = "Please sign in with your Google account.";
     googleButton.hidden = false;
     signOutButton.hidden = true;
   }
@@ -77,7 +351,36 @@ window.openSection = function(section) {
     alert("Please sign in first.");
     return;
   }
-
   alert(section + " section coming soon!");
 };
 </script>
+
+<script>
+let installPrompt;
+const installButton = document.getElementById("installButton");
+
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  installPrompt = event;
+  installButton.hidden = false;
+});
+
+installButton.addEventListener("click", async () => {
+  if (!installPrompt) return;
+  installPrompt.prompt();
+  await installPrompt.userChoice;
+  installPrompt = null;
+  installButton.hidden = true;
+});
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("Mathuku Family is ready"))
+      .catch(error => console.error("Service worker error:", error));
+  });
+}
+</script>
+
+</body>
+</html>
