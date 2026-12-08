@@ -1,138 +1,122 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080808">
-<meta name="description" content="Mathuku Family — United in Love, Strengthened by Faith">
-<title>Mathuku Family</title>
-<link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" sizes="96x96" href="./mathuku-favicon.png">
-<link rel="apple-touch-icon" href="./mathuku-apple-touch-icon.png">
-<style>
-:root{--gold:#d6ad45;--gold2:#f3d98c;--bg:#090909;--panel:#171717;--panel2:#101010;--text:#f7f3e9;--muted:#bdb6a6;--line:#493d25;--danger:#a83b3b}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Arial,sans-serif}
-body.light{--bg:#f4f0e6;--panel:#fff;--panel2:#f7f3e9;--text:#17140e;--muted:#625b4d;--line:#d7c48d}
-header{background:#050505;border-bottom:2px solid var(--gold);padding:17px 14px;text-align:center}
-header img{width:94px;height:94px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);box-shadow:0 0 18px #d6ad4566}
-header h1{margin:6px 0 0;color:var(--gold);font-size:25px}header p{margin:2px;color:#ddd;font-size:13px}
-main{max-width:1000px;margin:auto;padding:14px}.panel,.section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
-h2,h3{color:var(--gold);margin:0 0 10px}h2{font-size:21px}h3{font-size:17px}p{margin:7px 0}.small,.muted{color:var(--muted);font-size:13px}
-input,select,textarea{display:block;width:100%;padding:12px;margin:9px 0;background:var(--panel2);color:var(--text);border:1px solid #806a37;border-radius:8px;font-size:16px}
-textarea{min-height:85px}button,.btn{display:inline-block;background:var(--gold);color:#17120a;border:0;border-radius:8px;padding:11px 14px;font-weight:bold;font-size:14px;text-decoration:none;margin:4px 3px 4px 0;cursor:pointer}
-button.secondary,.btn.secondary{background:#343434;color:white;border:1px solid #666}button.danger{background:var(--danger);color:white}button:disabled{opacity:.5}
-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:13px}nav button{margin:0;min-height:47px}
-.section{display:none}.section.active{display:block}.item{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
-.item strong{color:var(--gold2)}.actions{margin-top:8px}.actions button{font-size:12px;padding:8px 10px}
-.hidden{display:none!important}a{color:var(--gold2);overflow-wrap:anywhere}hr{border:0;border-top:1px solid var(--line);margin:14px 0}
-#status,.notice{background:#282216;color:#f2d88f;padding:10px;border-radius:8px;margin:10px 0}.light #status,.light .notice{background:#f7edcf;color:#4c3908}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}.gallery-grid img{width:100%;height:145px;object-fit:cover;border-radius:8px}
-.badge{display:inline-block;border:1px solid var(--gold);border-radius:20px;padding:2px 9px;color:var(--gold2);font-size:12px}
-footer{text-align:center;color:var(--muted);padding:22px;font-size:12px}
-@media(min-width:680px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}.dashboard{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
-</style>
-</head>
-<body>
-<header>
-<img src="./mathuku-icon-192.png" alt="Mathuku Family circular emblem">
-<h1>Mathuku Family</h1><p>United in Love, Strengthened by Faith</p>
-</header>
-<main>
-<section class="panel" id="loginPanel">
-<h2>Family Access</h2><p class="small">Sign in with your Google account. Family information is available only to approved members.</p>
-<button id="loginButton">Sign in with Google</button><button id="logoutButton" class="secondary hidden">Sign out</button>
-<button id="themeButton" class="secondary">Light / Dark</button>
-<div id="status" role="status">Please sign in to continue.</div><p id="signedInAs" class="small"></p>
-</section>
-<section class="panel hidden" id="accessPanel">
-<h2>Family membership access</h2><p id="accessMessage">Your membership status will appear here.</p>
-<button id="requestAccessButton">Request family access</button><button id="accessLogoutButton" class="secondary">Sign out</button>
-</section>
-
-<div id="appArea" class="hidden">
-<section class="panel">
-<h2>Family Dashboard</h2><p>Welcome to the Mathuku Family community platform.</p>
-<p id="roleLabel" class="badge">Approved family member</p>
-<div class="dashboard">
-<div class="item"><strong>Family unity</strong><p class="small">United in love, strengthened by faith.</p></div>
-<div class="item"><strong>Stay connected</strong><p class="small">Share family news, events and messages.</p></div>
-</div>
-<nav>
-<button data-section="membersSection">Family Members</button>
-<button data-section="communicationSection">Communication</button>
-<button data-section="gallerySection">Gallery</button>
-<button data-section="eventsSection">Calendar & Events</button>
-<button data-section="announcementsSection">Announcements</button>
-<button data-section="contributionsSection">Contributions</button>
-<button data-section="electionsSection">Leadership Elections</button>
-<button data-section="adminSection" class="admin-only hidden">Admin Panel</button>
-</nav>
+<button data-section="membersSection">👨‍👩‍👧‍👦 Family Members</button>
+<button data-section="communicationSection">💬 Communication</button>
+<button data-section="gallerySection">📸 Gallery</button>
+<button data-section="eventsSection">📅 Calendar & Events</button>
+<button data-section="announcementsSection">📢 Announcements</button>
+<button data-section="contributionsSection">💰 Contributions</button>
+<button data-section="committeeSection">👑 Leadership & Committees</button>
+<button data-section="minutesSection">📝 Minutes Workspace</button>
+<button data-section="adminSection" class="admin-only hidden">⚙️ Admin Panel</button>
+</>
 </section>
 
 <section id="membersSection" class="section active">
-<h2>Family Members</h2><p class="small">Member directory management is reserved for the administrator.</p>
+<h2>👨‍👩‍👧‍👦 Family Members</h2><p class="small">Member directory management is reserved for the administrator.</p>
 <form id="memberForm" class="admin-only hidden">
 <input id="memberName" placeholder="Full name" required><input id="memberPhone" type="tel" placeholder="Phone number">
 <input id="memberRelation" placeholder="Relationship"><input id="memberHousehold" placeholder="Parent / Household">
-<button type="submit" id="memberSaveButton">Add Family Member</button><button type="button" class="secondary hidden" id="memberCancelButton">Cancel Edit</button>
+<button type="submit" id="memberSaveButton">➕ Add Family Member</button><button type="button" class="secondary hidden" id="memberCancelButton">Cancel Edit</button>
 </form><div id="membersList"></div>
 </section>
 
 <section id="communicationSection" class="section">
-<h2>Family Communication</h2>
-<div class="item"><h3>Mathuku Family WhatsApp Group</h3><p>Join the official family group to share updates and stay connected.</p>
+<h2>💬 Family Communication</h2>
+<div class="item"><h3>📱 Mathuku Family WhatsApp Group</h3><p>Join the official family group to share updates and stay connected.</p>
 <a class="btn" href="https://chat.whatsapp.com/ERbZNaRpjWMIFHjfvWgxSa?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a></div>
-<h3>Family Chat</h3><p class="small">Messages are stored in Firestore. Offline writes are queued by Firebase and sync when the connection returns, when browser storage is available.</p>
+<h3>💌 Family Chat</h3><p class="small">Firestore offline persistence can queue writes and sync when connectivity returns, subject to browser support and Firebase configuration.</p>
 <div id="chatList" class="item" style="max-height:340px;overflow:auto">Loading messages…</div>
-<form id="chatForm"><textarea id="chatMessage" maxlength="2000" placeholder="Write a family message…" required></textarea><button type="submit">Send Message</button></form>
+<form id="chatForm"><textarea id="chatMessage" maxlength="2000" placeholder="Write a family message…" required></textarea><button type="submit">📨 Send Message</button></form>
 </section>
 
 <section id="gallerySection" class="section">
-<h2>Family Gallery</h2><p class="small">Approved members can view and upload family photos.</p>
+<h2>📸 Family Gallery</h2><p class="small">Approved members can view and upload family photos.</p>
 <input id="galleryFile" type="file" accept="image/*"><input id="galleryCaption" maxlength="160" placeholder="Photo caption (optional)">
-<button id="uploadPhotoButton">Upload Photo</button><div id="galleryList" class="grid gallery-grid"></div>
+<button id="uploadPhotoButton">⬆️ Upload Photo</button><div id="galleryList" class="grid gallery-grid"></div>
 </section>
 
 <section id="eventsSection" class="section">
-<h2>Family Calendar & Events</h2>
+<h2>📅 Family Calendar & Events</h2>
 <form id="eventForm" class="admin-only hidden">
 <input id="eventTitle" placeholder="Event title" required><select id="eventType">
-<option>Family meeting</option><option>Birthday</option><option>Wedding</option><option>Dowry / traditional ceremony</option><option>Funeral / memorial</option><option>Graduation</option><option>Family gathering</option><option>Other</option></select>
-<input id="eventDate" type="date" required><input id="eventLocation" placeholder="Location"><textarea id="eventDetails" placeholder="Event details"></textarea><button type="submit">Add Calendar Event</button>
+<option>Family meeting</option><option>Birthday</option><option>Wedding</option><option>Dowry / traditional ceremony</option><option>Funeral / memorial</option><option>Graduation</option><option>Family gathering</option><option>Family reunion</option><option>Other</option></select>
+<input id="eventDate" type="date" required><input id="eventLocation" placeholder="Location"><textarea id="eventDetails" placeholder="Event details"></textarea><button type="submit">➕ Add Calendar Event</button>
 </form><div id="eventsList"></div>
 </section>
 
 <section id="announcementsSection" class="section">
-<h2>Family Announcements</h2>
+<h2>📢 Family Announcements</h2>
 <form id="announcementForm" class="admin-only hidden"><input id="announcementTitle" placeholder="Announcement title" required>
-<textarea id="announcementDetails" placeholder="Write announcement details" required></textarea><button type="submit">Post Announcement</button></form>
+<textarea id="announcementDetails" placeholder="Write announcement details" required></textarea><button type="submit">📣 Post Announcement</button></form>
 <div id="announcementsList"></div>
 </section>
 
 <section id="contributionsSection" class="section">
-<h2>Family Contributions</h2><div class="item"><h3>Temporary M-Pesa Till Number</h3><p style="font-size:27px;color:var(--gold2);font-weight:bold">3188406</p>
-<button id="copyTillButton">Copy Till Number</button><p class="small">Confirm the purpose and amount with family organisers. Payments are not automatically verified by this app.</p></div>
+<h2>💰 Family Contributions</h2><div class="item"><h3>📲 Temporary M-Pesa Till Number</h3><p style="font-size:27px;color:var(--navy);font-weight:800">3188406</p>
+<button id="copyTillButton">📋 Copy Till Number</button><p class="small">Confirm the purpose and amount with family organisers. Payments are not automatically verified by this app.</p></div>
 <form id="contributionForm" class="admin-only hidden"><input id="contributionName" placeholder="Contributor / family name" required>
 <input id="contributionPurpose" placeholder="Contribution purpose" required><input id="contributionPledged" type="number" min="0" step="1" placeholder="Amount pledged (KSh)" required>
-<input id="contributionPaid" type="number" min="0" step="1" placeholder="Amount paid (KSh)" required><button type="submit">Record Contribution</button></form>
+<input id="contributionPaid" type="number" min="0" step="1" placeholder="Amount paid (KSh)" required><button type="submit">➕ Record Contribution</button></form>
 <div id="contributionSummary" class="item"></div><div id="contributionsList"></div>
 </section>
 
-<section id="electionsSection" class="section">
-<h2>Leadership Committee Elections</h2><p class="small">The administrator creates an election and publishes candidate names. Approved members can cast one vote per election. Votes are recorded under a unique member-and-election document.</p>
-<form id="electionForm" class="admin-only hidden"><input id="electionTitle" placeholder="Election title (e.g. 2027 Family Committee)" required>
-<textarea id="electionCandidates" placeholder="Enter one candidate per line" required></textarea><input id="electionDeadline" type="date"><button type="submit">Create Election</button></form>
-<div id="electionsList"></div>
+<section id="committeeSection" class="section">
+<h2>👑 Family Leadership & Committees</h2>
+<p class="small">This section replaces elections. The family may record its leadership team and appoint a separate organising committee for each occasion.</p>
+<form id="leaderForm" class="admin-only hidden">
+<h3>🏛️ Family Leadership Team</h3>
+<input id="leaderName" placeholder="Member's full name" required>
+<select id="leaderPosition"><option>Chairperson / Chairlady</option><option>Vice Chairperson</option><option>Secretary</option><option>Assistant Secretary</option><option>Treasurer</option><option>Assistant Treasurer</option><option>Organising Secretary</option><option>Welfare Coordinator</option><option>Family Representative</option><option>Committee Member</option></select>
+<input id="leaderPhone" placeholder="Phone number (optional)"><button type="submit">➕ Add Leadership Member</button>
+</form>
+<div id="leadersList"></div>
+<hr>
+<h3>🎉 Occasion-Specific Committees</h3>
+<p class="small">Examples: weddings, dowry/traditional ceremonies, funerals, birthdays, reunions, welfare and family meetings.</p>
+<form id="occasionCommitteeForm" class="admin-only hidden">
+<input id="committeeOccasion" placeholder="Occasion / committee name" required>
+<input id="committeeLeader" placeholder="Committee chairperson / leader" required>
+<input id="committeeSecretary" placeholder="Secretary (optional)">
+<input id="committeeTreasurer" placeholder="Treasurer (optional)">
+<textarea id="committeeMembers" placeholder="Other committee members — one name per line"></textarea>
+<textarea id="committeeDuties" placeholder="Responsibilities and assigned tasks"></textarea>
+<input id="committeeDate" type="date"><input id="committeeVenue" placeholder="Venue (optional)">
+<select id="committeeStatus"><option>Planning</option><option>Ongoing</option><option>Completed</option></select>
+<button type="submit">➕ Create Occasion Committee</button>
+</form>
+<div id="occasionCommitteesList"></div>
+</section>
+
+<section id="minutesSection" class="section">
+<h2>📝 Minutes & Meeting Records</h2>
+<p class="small">Record full proceedings, attendance, summaries, decisions and action points for each meeting. Each meeting has its own attendance register.</p>
+<form id="minutesForm" class="admin-only hidden">
+<input id="meetingTitle" placeholder="Meeting title / type" required>
+<input id="meetingDate" type="date" required><input id="meetingVenue" placeholder="Meeting venue">
+<input id="meetingChair" placeholder="Chairperson of this meeting">
+<input id="meetingSecretary" placeholder="Secretary recording minutes">
+<h3>👥 Attendance Register</h3>
+<p class="small">Enter members present, absent, apologies or late arrivals. You may use the registered family directory to help identify members.</p>
+<div id="attendanceBuilder"></div>
+<button type="button" class="secondary" id="addAttendanceRow">➕ Add Attendance Row</button>
+<textarea id="meetingProceedings" placeholder="Full meeting proceedings / notes"></textarea>
+<button type="button" class="secondary" id="makeSummaryButton">✨ Create Quick Summary</button>
+<textarea id="meetingSummary" placeholder="Meeting summary (secretary can write or generate a simple summary from the notes)"></textarea>
+<textarea id="meetingResolutions" placeholder="Resolutions and decisions agreed"></textarea>
+<textarea id="meetingActions" placeholder="Action points — task, responsible person and deadline"></textarea>
+<button type="submit">💾 Save Meeting Minutes</button>
+</form>
+<div id="minutesList"></div>
 </section>
 
 <section id="adminSection" class="section">
-<h2>Administrator Panel</h2><p class="small">Review membership requests and manage family access. Keep this account secure.</p>
-<h3>Pending access requests</h3><div id="requestsList"></div>
-<h3>Approved app members</h3><div id="approvedList"></div>
+<h2>⚙️ Administrator Panel</h2><p class="small">Review membership requests and manage family access. Keep this account secure.</p>
+<h3>📨 Pending access requests</h3><div id="requestsList"></div>
+<h3>✅ Approved app members</h3><div id="approvedList"></div>
 </section>
 </div>
 </main>
-<footer>Mathuku Family • United in Love, Strengthened by Faith</footer>
+<footer>Mathuku Family • <i>United in Love, Strengthened by Faith</i> 💙</footer>
 
 <script type="module">
 import {initializeApp} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
@@ -140,125 +124,88 @@ import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} f
 import {getFirestore,collection,addDoc,getDocs,getDoc,doc,setDoc,updateDoc,deleteDoc,serverTimestamp,query,orderBy,onSnapshot,enableIndexedDbPersistence} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
 import {getStorage,ref,uploadBytes,getDownloadURL,deleteObject} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-storage.js";
 
-const firebaseConfig={apiKey:"AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",authDomain:"mathuku-family-2610.firebaseapp.com",projectId:"mathuku-family-2610",storageBucket:"mathuku-family-2610.firebasestorage.app",messagingSenderId:"375784553294",appId:"1:375784553294:web:a5afdbc3e606c5bc7c7c1f",measurementId:"G-YYKPBKDBDP"};
+const firebaseConfig={apiKey:"AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEc",authDomain:"mathuku-family-2610.firebaseapp.com",projectId:"mathuku-family-2610",storageBucket:"mathuku-family-2610.firebasestorage.app",messagingSenderId:"375784553294",appId:"1:375784553294:web:a5afdbc3e606c5bc7c7c1f",measurementId:"G-YYKPBKDBDP"};
 const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),storage=getStorage(app),provider=new GoogleAuthProvider();
 const ADMIN_EMAIL="xtremtech1@gmail.com";
-let currentUser=null,isAdmin=false,isApproved=false,editingMemberId=null,chatUnsubscribe=null;
-const $=id=>document.getElementById(id), esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-const emailOf=u=>(u?.email||"").toLowerCase();
-const status=m=>{$("status").textContent=m};
+let currentUser=null,isAdmin=false,isApproved=false,editingMemberId=null,chatUnsubscribe=null,familyDirectory=[];
+const $=id=>document.getElementById(id),esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const emailOf=u=>(u?.email||"").toLowerCase(),status=m=>{$("status").textContent=m};
 const requireApproved=()=>{if(!currentUser||(!isAdmin&&!isApproved)){alert("Approved family access is required.");return false}return true};
 const requireAdmin=()=>{if(!isAdmin){alert("Only the family administrator can do this.");return false}return true};
-const col=name=>collection(db,name), refDoc=(name,id)=>doc(db,name,id);
+const col=name=>collection(db,name),refDoc=(name,id)=>doc(db,name,id);
 async function rows(name){const s=await getDocs(col(name));return s.docs.map(d=>({id:d.id,...d.data()}))}
 function showApp(){
- $("appArea").classList.toggle("hidden",!isApproved&&!isAdmin);
- $("accessPanel").classList.toggle("hidden",!currentUser||isApproved||isAdmin);
+ $("appArea").classList.toggle("hidden",!isApproved&&!isAdmin);$("accessPanel").classList.toggle("hidden",!currentUser||isApproved||isAdmin);
  $("loginButton").classList.toggle("hidden",!!currentUser);$("logoutButton").classList.toggle("hidden",!currentUser);
- $("signedInAs").textContent=currentUser?"Signed in as: "+currentUser.email:"";
- $("roleLabel").textContent=isAdmin?"Administrator": "Approved family member";
+ $("signedInAs").textContent=currentUser?"Signed in as: "+currentUser.email:"";$("roleLabel").textContent=isAdmin?"Administrator":"Approved family member";
  document.querySelectorAll(".admin-only").forEach(el=>el.classList.toggle("hidden",!isAdmin));
 }
 async function refreshAuth(user){
  currentUser=user;isAdmin=!!user&&emailOf(user)===ADMIN_EMAIL;isApproved=false;
- if(user&&!isAdmin){
-   try{const m=await getDoc(refDoc("memberships",user.uid));isApproved=m.exists()&&m.data().status==="approved"}
-   catch(e){status("Could not check membership: "+e.message)}
- }
+ if(user&&!isAdmin){try{const m=await getDoc(refDoc("memberships",user.uid));isApproved=m.exists()&&m.data().status==="approved"}catch(e){status("Could not check membership: "+e.message)}}
  showApp();
  if(!user){status("Please sign in to continue.");$("accessMessage").textContent="Sign in to request family access.";stopChat();return}
  if(isAdmin||isApproved){status(isAdmin?"Administrator access granted.":"Family access approved.");await refreshAll();startChat()}
  else{$("accessMessage").textContent="Your account is signed in, but family access has not yet been approved. Send an access request to the family administrator.";status("Membership approval required.");stopChat()}
 }
-window.addEventListener("unhandledrejection",e=>{console.error(e.reason);status("An operation failed. Please check your connection and Firebase rules.")});
+window.addEventListener("unhandledrejection",e=>{console.error(e.reason);status("An operation failed. Check your connection and Firebase rules.")});
 $("loginButton").onclick=async()=>{try{await signInWithPopup(auth,provider)}catch(e){status("Sign-in error: "+e.message)}};
 async function logout(){try{await signOut(auth)}catch(e){status("Sign-out error: "+e.message)}}
 $("logoutButton").onclick=logout;$("accessLogoutButton").onclick=logout;
-$("requestAccessButton").onclick=async()=>{
- if(!currentUser)return;
- try{
-  const r=refDoc("accessRequests",currentUser.uid),existing=await getDoc(r);
-  if(existing.exists()&&existing.data().status==="pending"){alert("Your request is already waiting for approval.");return}
-  await setDoc(r,{uid:currentUser.uid,email:currentUser.email||"",displayName:currentUser.displayName||"",photoURL:currentUser.photoURL||"",status:"pending",requestedAt:serverTimestamp()});
-  $("accessMessage").textContent="Your request has been sent. Please wait for administrator approval.";alert("Access request submitted.");
- }catch(e){alert("Could not submit request: "+e.message)}
-};
+$("requestAccessButton").onclick=async()=>{if(!currentUser)return;try{const r=refDoc("accessRequests",currentUser.uid),existing=await getDoc(r);if(existing.exists()&&existing.data().status==="pending"){alert("Your request is already waiting for approval.");return}await setDoc(r,{uid:currentUser.uid,email:currentUser.email||"",displayName:currentUser.displayName||"",photoURL:currentUser.photoURL||"",status:"pending",requestedAt:serverTimestamp()});$("accessMessage").textContent="Your request has been sent. Please wait for administrator approval.";alert("Access request submitted.")}catch(e){alert("Could not submit request: "+e.message)}};
 onAuthStateChanged(auth,refreshAuth);
 try{await enableIndexedDbPersistence(db)}catch(e){console.info("Firestore offline persistence unavailable:",e.code||e.message)}
-
 document.querySelectorAll("[data-section]").forEach(b=>b.onclick=()=>openSection(b.dataset.section));
-window.openSection=id=>{document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));$(id)?.classList.add("active");if(id==="adminSection")loadAdmin();if(id==="membersSection")loadMembers();if(id==="gallerySection")loadGallery();if(id==="eventsSection")loadEvents();if(id==="announcementsSection")loadAnnouncements();if(id==="contributionsSection")loadContributions();if(id==="electionsSection")loadElections()};
-async function refreshAll(){await Promise.allSettled([loadMembers(),loadGallery(),loadEvents(),loadAnnouncements(),loadContributions(),loadElections(),...(isAdmin?[loadAdmin()]:[])]);}
+window.openSection=id=>{document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));$(id)?.classList.add("active");const loaders={adminSection:loadAdmin,membersSection:loadMembers,gallerySection:loadGallery,eventsSection:loadEvents,announcementsSection:loadAnnouncements,contributionsSection:loadContributions,committeeSection:loadCommittees,minutesSection:loadMinutes};if(loaders[id])loaders[id]()};
+async function refreshAll(){await Promise.allSettled([loadMembers(),loadGallery(),loadEvents(),loadAnnouncements(),loadContributions(),loadCommittees(),loadMinutes(),...(isAdmin?[loadAdmin()]:[])]);}
 
-async function loadMembers(){
- if(!requireApproved())return;
- try{const a=await rows("familyMembers");$("membersList").innerHTML=a.length?a.map(m=>`<div class="item"><strong>${esc(m.name||"Unnamed member")}</strong><p>Phone: ${esc(m.phone||"Not provided")}</p><p>Relationship: ${esc(m.relation||"Not provided")}</p><p>Household: ${esc(m.parentId||m.household||"Not provided")}</p>${isAdmin?`<button class="secondary" data-edit-member="${esc(m.id)}">Edit</button><button class="danger" data-delete-member="${esc(m.id)}">Delete</button>`:""}</div>`).join(""):"<p>No family members added yet.</p>";
- $("membersList").querySelectorAll("[data-edit-member]").forEach(b=>b.onclick=()=>editMember(b.dataset.editMember));$("membersList").querySelectorAll("[data-delete-member]").forEach(b=>b.onclick=()=>deleteMember(b.dataset.deleteMember));
- }catch(e){$("membersList").textContent="Could not load members: "+e.message}
-}
-$("memberForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const d={name:$("memberName").value.trim(),phone:$("memberPhone").value.trim(),relation:$("memberRelation").value.trim(),parentId:$("memberHousehold").value.trim(),updatedAt:serverTimestamp()};
- try{if(editingMemberId)await updateDoc(refDoc("familyMembers",editingMemberId),d);else await addDoc(col("familyMembers"),{...d,createdAt:serverTimestamp(),addedBy:currentUser.email});cancelMemberEdit();await loadMembers()}catch(x){alert("Save failed: "+x.message)}};
-async function editMember(id){const a=await rows("familyMembers"),m=a.find(x=>x.id===id);if(!m)return;editingMemberId=id;$("memberName").value=m.name||"";$("memberPhone").value=m.phone||"";$("memberRelation").value=m.relation||"";$("memberHousehold").value=m.parentId||"";$("memberSaveButton").textContent="Save Changes";$("memberCancelButton").classList.remove("hidden")}
-function cancelMemberEdit(){editingMemberId=null;$("memberForm").reset();$("memberSaveButton").textContent="Add Family Member";$("memberCancelButton").classList.add("hidden")}
+async function loadMembers(){if(!requireApproved())return;try{familyDirectory=await rows("familyMembers");$("membersList").innerHTML=familyDirectory.length?familyDirectory.map(m=>`<div class="item"><strong>${esc(m.name||"Unnamed member")}</strong><p>📞 ${esc(m.phone||"Not provided")}</p><p>Relationship: ${esc(m.relation||"Not provided")}</p><p>Household: ${esc(m.parentId||m.household||"Not provided")}</p>${isAdmin?`<button class="secondary" data-edit-member="${esc(m.id)}">Edit</button><button class="danger" data-delete-member="${esc(m.id)}">Delete</button>`:""}</div>`).join(""):"<p>No family members added yet.</p>";$("membersList").querySelectorAll("[data-edit-member]").forEach(b=>b.onclick=()=>editMember(b.dataset.editMember));$("membersList").querySelectorAll("[data-delete-member]").forEach(b=>b.onclick=()=>deleteMember(b.dataset.deleteMember));populateAttendanceNames()}catch(e){$("membersList").textContent="Could not load members: "+e.message}}
+$("memberForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const d={name:$("memberName").value.trim(),phone:$("memberPhone").value.trim(),relation:$("memberRelation").value.trim(),parentId:$("memberHousehold").value.trim(),updatedAt:serverTimestamp()};try{if(editingMemberId)await updateDoc(refDoc("familyMembers",editingMemberId),d);else await addDoc(col("familyMembers"),{...d,createdAt:serverTimestamp(),addedBy:currentUser.email});cancelMemberEdit();await loadMembers()}catch(x){alert("Save failed: "+x.message)}};
+async function editMember(id){const m=familyDirectory.find(x=>x.id===id);if(!m)return;editingMemberId=id;$("memberName").value=m.name||"";$("memberPhone").value=m.phone||"";$("memberRelation").value=m.relation||"";$("memberHousehold").value=m.parentId||"";$("memberSaveButton").textContent="Save Changes";$("memberCancelButton").classList.remove("hidden")}
+function cancelMemberEdit(){editingMemberId=null;$("memberForm").reset();$("memberSaveButton").textContent="➕ Add Family Member";$("memberCancelButton").classList.add("hidden")}
 $("memberCancelButton").onclick=cancelMemberEdit;
 async function deleteMember(id){if(!requireAdmin()||!confirm("Delete this family directory record?"))return;try{await deleteDoc(refDoc("familyMembers",id));loadMembers()}catch(e){alert(e.message)}}
 
-async function loadAdmin(){
- if(!requireAdmin())return;
- try{
-  const req=await rows("accessRequests");const pending=req.filter(x=>x.status==="pending");
-  $("requestsList").innerHTML=pending.length?pending.map(r=>`<div class="item"><strong>${esc(r.displayName||r.email)}</strong><p>${esc(r.email)}</p><span class="badge">Pending</span><div class="actions"><button data-approve="${esc(r.uid)}">Approve</button><button class="danger" data-reject="${esc(r.uid)}">Reject</button></div></div>`).join(""):"<p>No pending requests.</p>";
-  $("requestsList").querySelectorAll("[data-approve]").forEach(b=>b.onclick=()=>approveMember(b.dataset.approve));
-  $("requestsList").querySelectorAll("[data-reject]").forEach(b=>b.onclick=()=>rejectMember(b.dataset.reject));
-  const mem=await rows("memberships");$("approvedList").innerHTML=mem.length?mem.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||m.uid)}</strong><p>${esc(m.email||"")}</p><span class="badge">${esc(m.status||"unknown")}</span>${m.uid!==currentUser.uid?`<button class="danger" data-revoke="${esc(m.uid)}">Revoke access</button>`:""}</div>`).join(""):"<p>No app members approved yet.</p>";
-  $("approvedList").querySelectorAll("[data-revoke]").forEach(b=>b.onclick=()=>revokeMember(b.dataset.revoke));
- }catch(e){$("requestsList").textContent="Could not load requests: "+e.message}
-}
-async function approveMember(uid){
- if(!requireAdmin())return;try{const r=await getDoc(refDoc("accessRequests",uid));if(!r.exists())throw Error("Request not found");const d=r.data();
- await setDoc(refDoc("memberships",uid),{uid,email:d.email||"",displayName:d.displayName||"",status:"approved",approvedBy:currentUser.email,approvedAt:serverTimestamp()});
- await updateDoc(refDoc("accessRequests",uid),{status:"approved",reviewedAt:serverTimestamp(),reviewedBy:currentUser.email});await loadAdmin();alert("Member approved.")}catch(e){alert("Approval failed: "+e.message)}
-}
+async function loadAdmin(){if(!requireAdmin())return;try{const req=await rows("accessRequests"),pending=req.filter(x=>x.status==="pending");$("requestsList").innerHTML=pending.length?pending.map(r=>`<div class="item"><strong>${esc(r.displayName||r.email)}</strong><p>${esc(r.email)}</p><span class="badge">Pending</span><div class="actions"><button data-approve="${esc(r.uid)}">Approve</button><button class="danger" data-reject="${esc(r.uid)}">Reject</button></div></div>`).join(""):"<p>No pending requests.</p>";$("requestsList").querySelectorAll("[data-approve]").forEach(b=>b.onclick=()=>approveMember(b.dataset.approve));$("requestsList").querySelectorAll("[data-reject]").forEach(b=>b.onclick=()=>rejectMember(b.dataset.reject));const mem=await rows("memberships");$("approvedList").innerHTML=mem.length?mem.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||m.uid)}</strong><p>${esc(m.email||"")}</p><span class="badge">${esc(m.status||"unknown")}</span>${m.uid!==currentUser.uid?`<button class="danger" data-revoke="${esc(m.uid)}">Revoke access</button>`:""}</div>`).join(""):"<p>No app members approved yet.</p>";$("approvedList").querySelectorAll("[data-revoke]").forEach(b=>b.onclick=()=>revokeMember(b.dataset.revoke))}catch(e){$("requestsList").textContent="Could not load requests: "+e.message}}
+async function approveMember(uid){if(!requireAdmin())return;try{const r=await getDoc(refDoc("accessRequests",uid));if(!r.exists())throw Error("Request not found");const d=r.data();await setDoc(refDoc("memberships",uid),{uid,email:d.email||"",displayName:d.displayName||"",status:"approved",approvedBy:currentUser.email,approvedAt:serverTimestamp()});await updateDoc(refDoc("accessRequests",uid),{status:"approved",reviewedAt:serverTimestamp(),reviewedBy:currentUser.email});await loadAdmin();alert("Member approved.")}catch(e){alert("Approval failed: "+e.message)}}
 async function rejectMember(uid){if(!requireAdmin())return;try{await updateDoc(refDoc("accessRequests",uid),{status:"rejected",reviewedAt:serverTimestamp(),reviewedBy:currentUser.email});await loadAdmin()}catch(e){alert(e.message)}}
 async function revokeMember(uid){if(!requireAdmin()||!confirm("Revoke this member's app access?"))return;try{await updateDoc(refDoc("memberships",uid),{status:"revoked",revokedAt:serverTimestamp()});await loadAdmin()}catch(e){alert(e.message)}}
 
-function startChat(){
- stopChat();if(!currentUser||(!isAdmin&&!isApproved))return;
- chatUnsubscribe=onSnapshot(query(col("familyChat"),orderBy("createdAt","asc")),snap=>{
-  const a=snap.docs.slice(-100).map(d=>({id:d.id,...d.data()}));
-  $("chatList").innerHTML=a.length?a.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||"Family member")}</strong><p>${esc(m.message)}</p><p class="small">${m.createdAt?.toDate?m.createdAt.toDate().toLocaleString():"Sending…"}</p></div>`).join(""):"No messages yet. Start the family conversation.";
-  $("chatList").scrollTop=$("chatList").scrollHeight;
- },e=>{$("chatList").textContent="Chat unavailable: "+e.message});
-}
+function startChat(){stopChat();if(!currentUser||(!isAdmin&&!isApproved))return;chatUnsubscribe=onSnapshot(query(col("familyChat"),orderBy("createdAt","asc")),snap=>{const a=snap.docs.slice(-100).map(d=>({id:d.id,...d.data()}));$("chatList").innerHTML=a.length?a.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||"Family member")}</strong><p>${esc(m.message)}</p><p class="small">${m.createdAt?.toDate?m.createdAt.toDate().toLocaleString():"Sending…"}</p></div>`).join(""):"No messages yet. Start the family conversation.";$("chatList").scrollTop=$("chatList").scrollHeight},e=>{$("chatList").textContent="Chat unavailable: "+e.message})}
 function stopChat(){if(chatUnsubscribe){chatUnsubscribe();chatUnsubscribe=null}}
 $("chatForm").onsubmit=async e=>{e.preventDefault();if(!requireApproved())return;const message=$("chatMessage").value.trim();if(!message)return;try{await addDoc(col("familyChat"),{uid:currentUser.uid,email:currentUser.email||"",displayName:currentUser.displayName||currentUser.email||"Family member",message,createdAt:serverTimestamp()});$("chatMessage").value=""}catch(x){alert("Message could not be queued: "+x.message)}};
 
-$("uploadPhotoButton").onclick=async()=>{
- if(!requireApproved())return;const f=$("galleryFile").files[0];if(!f)return alert("Choose a photo first.");if(!f.type.startsWith("image/")||f.size>5*1024*1024)return alert("Choose an image smaller than 5 MB.");
- try{const path=`familyGallery/${currentUser.uid}/${Date.now()}_${f.name.replace(/[^a-zA-Z0-9._-]/g,"_")}`,r=ref(storage,path);await uploadBytes(r,f);const url=await getDownloadURL(r);await addDoc(col("familyGallery"),{url,path,caption:$("galleryCaption").value.trim(),uid:currentUser.uid,uploadedBy:currentUser.email||"",createdAt:serverTimestamp()});$("galleryFile").value="";$("galleryCaption").value="";await loadGallery();alert("Photo uploaded.")}catch(e){alert("Upload failed: "+e.message)}
-};
+$("uploadPhotoButton").onclick=async()=>{if(!requireApproved())return;const f=$("galleryFile").files[0];if(!f)return alert("Choose a photo first.");if(!f.type.startsWith("image/")||f.size>5*1024*1024)return alert("Choose an image smaller than 5 MB.");try{const path=`familyGallery/${currentUser.uid}/${Date.now()}_${f.name.replace(/[^a-zA-Z0-9._-]/g,"_")}`,r=ref(storage,path);await uploadBytes(r,f);const url=await getDownloadURL(r);await addDoc(col("familyGallery"),{url,path,caption:$("galleryCaption").value.trim(),uid:currentUser.uid,uploadedBy:currentUser.email||"",createdAt:serverTimestamp()});$("galleryFile").value="";$("galleryCaption").value="";await loadGallery();alert("Photo uploaded.")}catch(e){alert("Upload failed: "+e.message)}};
 async function loadGallery(){if(!requireApproved())return;try{const a=await rows("familyGallery");$("galleryList").innerHTML=a.length?a.map(g=>`<div class="item"><img src="${esc(g.url)}" alt="Family photo"><p>${esc(g.caption||"Family moment")}</p>${isAdmin||g.uid===currentUser.uid?`<button class="danger" data-photo-delete="${esc(g.id)}">Delete</button>`:""}</div>`).join(""):"<p>No photos uploaded yet.</p>";$("galleryList").querySelectorAll("[data-photo-delete]").forEach(b=>b.onclick=()=>removePhoto(b.dataset.photoDelete))}catch(e){$("galleryList").textContent="Gallery error: "+e.message}}
 async function removePhoto(id){if(!requireApproved()||!confirm("Delete this photo?"))return;try{const g=(await rows("familyGallery")).find(x=>x.id===id);if(!g)return;if(!isAdmin&&g.uid!==currentUser.uid)throw Error("You can delete only your own uploads.");if(g.path)await deleteObject(ref(storage,g.path));await deleteDoc(refDoc("familyGallery",id));await loadGallery()}catch(e){alert("Delete failed: "+e.message)}}
 
 $("eventForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("familyEvents"),{title:$("eventTitle").value.trim(),type:$("eventType").value,date:$("eventDate").value,location:$("eventLocation").value.trim(),details:$("eventDetails").value.trim(),createdBy:currentUser.email,createdAt:serverTimestamp()});$("eventForm").reset();loadEvents()}catch(x){alert(x.message)}};
-async function loadEvents(){if(!requireApproved())return;try{const a=await rows("familyEvents");a.sort((x,y)=>String(x.date||"").localeCompare(String(y.date||"")));$("eventsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.title)}</strong> <span class="badge">${esc(x.type||"Event")}</span><p>Date: ${esc(x.date||"Not set")}</p><p>Location: ${esc(x.location||"Not set")}</p><p>${esc(x.details||"")}</p>${isAdmin?`<button class="danger" data-event-delete="${esc(x.id)}">Delete</button>`:""}</div>`).join(""):"<p>No events yet.</p>";$("eventsList").querySelectorAll("[data-event-delete]").forEach(b=>b.onclick=async()=>{if(confirm("Delete event?")){await deleteDoc(refDoc("familyEvents",b.dataset.eventDelete));loadEvents()}})}catch(e){$("eventsList").textContent=e.message}}
+async function loadEvents(){if(!requireApproved())return;try{const a=await rows("familyEvents");a.sort((x,y)=>String(x.date||"").localeCompare(String(y.date||"")));$("eventsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.title)}</strong> <span class="badge">${esc(x.type||"Event")}</span><p>📅 ${esc(x.date||"Not set")} · 📍 ${esc(x.location||"Not set")}</p><p>${esc(x.details||"")}</p>${isAdmin?`<button class="danger" data-event-delete="${esc(x.id)}">Delete</button>`:""}</div>`).join(""):"<p>No events yet.</p>";$("eventsList").querySelectorAll("[data-event-delete]").forEach(b=>b.onclick=async()=>{if(confirm("Delete event?")){await deleteDoc(refDoc("familyEvents",b.dataset.eventDelete));loadEvents()}})}catch(e){$("eventsList").textContent=e.message}}
 
 $("announcementForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("familyAnnouncements"),{title:$("announcementTitle").value.trim(),details:$("announcementDetails").value.trim(),createdBy:currentUser.email,createdAt:serverTimestamp()});$("announcementForm").reset();loadAnnouncements()}catch(x){alert(x.message)}};
 async function loadAnnouncements(){if(!requireApproved())return;try{const a=await rows("familyAnnouncements");a.sort((x,y)=>(y.createdAt?.seconds||0)-(x.createdAt?.seconds||0));$("announcementsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><p>${esc(x.details)}</p><p class="small">Posted by ${esc(x.createdBy||"Family administrator")}</p>${isAdmin?`<button class="danger" data-ann-delete="${esc(x.id)}">Delete</button>`:""}</div>`).join(""):"<p>No announcements yet.</p>";$("announcementsList").querySelectorAll("[data-ann-delete]").forEach(b=>b.onclick=async()=>{if(confirm("Delete announcement?")){await deleteDoc(refDoc("familyAnnouncements",b.dataset.annDelete));loadAnnouncements()}})}catch(e){$("announcementsList").textContent=e.message}}
 
 $("contributionForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const pledged=Number($("contributionPledged").value),paid=Number($("contributionPaid").value);if(!Number.isFinite(pledged)||!Number.isFinite(paid)||pledged<0||paid<0||paid>pledged)return alert("Enter valid amounts; paid cannot exceed pledged.");try{await addDoc(col("familyContributions"),{name:$("contributionName").value.trim(),purpose:$("contributionPurpose").value.trim(),pledged,paid,balance:pledged-paid,recordedBy:currentUser.email,createdAt:serverTimestamp()});$("contributionForm").reset();loadContributions()}catch(x){alert(x.message)}};
-async function loadContributions(){if(!requireApproved())return;try{const a=await rows("familyContributions"),p=a.reduce((s,x)=>s+Number(x.pledged||0),0),d=a.reduce((s,x)=>s+Number(x.paid||0),0);$("contributionSummary").innerHTML=`<strong>Contribution Summary</strong><p>Total pledged: KSh ${p.toLocaleString()}</p><p>Total paid: KSh ${d.toLocaleString()}</p><p>Outstanding: KSh ${(p-d).toLocaleString()}</p>`;$("contributionsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.name)}</strong><p>Purpose: ${esc(x.purpose)}</p><p>Pledged: KSh ${Number(x.pledged||0).toLocaleString()} · Paid: KSh ${Number(x.paid||0).toLocaleString()} · Balance: KSh ${Number(x.balance??(x.pledged-x.paid)).toLocaleString()}</p></div>`).join(""):"<p>No contributions recorded yet.</p>"}catch(e){$("contributionsList").textContent=e.message}}
+async function loadContributions(){if(!requireApproved())return;try{const a=await rows("familyContributions"),p=a.reduce((s,x)=>s+Number(x.pledged||0),0),d=a.reduce((s,x)=>s+Number(x.paid||0),0);$("contributionSummary").innerHTML=`<strong>📊 Contribution Summary</strong><p>Total pledged: KSh ${p.toLocaleString()}</p><p>Total paid: KSh ${d.toLocaleString()}</p><p>Outstanding: KSh ${(p-d).toLocaleString()}</p>`;$("contributionsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.name)}</strong><p>Purpose: ${esc(x.purpose)}</p><p>Pledged: KSh ${Number(x.pledged||0).toLocaleString()} · Paid: KSh ${Number(x.paid||0).toLocaleString()} · Balance: KSh ${Number(x.balance??(x.pledged-x.paid)).toLocaleString()}</p></div>`).join(""):"<p>No contributions recorded yet.</p>"}catch(e){$("contributionsList").textContent=e.message}}
 
-$("electionForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const candidates=$("electionCandidates").value.split("\n").map(x=>x.trim()).filter(Boolean);if(candidates.length<2)return alert("Enter at least two candidates, one per line.");try{await addDoc(col("familyElections"),{title:$("electionTitle").value.trim(),candidates,deadline:$("electionDeadline").value,status:"open",createdBy:currentUser.email,createdAt:serverTimestamp()});$("electionForm").reset();loadElections()}catch(x){alert("Could not create election: "+x.message)}};
-async function loadElections(){if(!requireApproved())return;try{const es=await rows("familyElections"),vs=await rows("electionVotes");$("electionsList").innerHTML=es.length?es.map(el=>{const mine=vs.find(v=>v.electionId===el.id&&v.uid===currentUser.uid);const counts=(el.candidates||[]).map(c=>({candidate:c,count:vs.filter(v=>v.electionId===el.id&&v.candidate===c).length}));return `<div class="item"><strong>${esc(el.title)}</strong><p class="small">Status: ${esc(el.status||"open")} ${el.deadline?"· Deadline: "+esc(el.deadline):""}</p>${el.status==="open"&&!mine?`<select id="vote-${esc(el.id)}">${(el.candidates||[]).map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("")}</select><button data-vote="${esc(el.id)}">Cast Vote</button>`:mine?'<span class="badge">Your vote has been recorded</span>':""}<div>${counts.map(c=>`<p>${esc(c.candidate)} — ${c.count} vote(s)</p>`).join("")}</div>${isAdmin?`<button class="secondary" data-close-election="${esc(el.id)}">${el.status==="open"?"Close election":"Reopen election"}</button>`:""}</div>`}).join(""):"<p>No elections have been created yet.</p>";
- $("electionsList").querySelectorAll("[data-vote]").forEach(b=>b.onclick=()=>castVote(b.dataset.vote));$("electionsList").querySelectorAll("[data-close-election]").forEach(b=>b.onclick=()=>toggleElection(b.dataset.closeElection,es.find(x=>x.id===b.dataset.closeElection)?.status));
- }catch(e){$("electionsList").textContent="Election error: "+e.message}}
-async function castVote(id){if(!requireApproved())return;const candidate=$("vote-"+id)?.value;if(!candidate)return;const voteId=id+"_"+currentUser.uid;try{await setDoc(refDoc("electionVotes",voteId),{electionId:id,uid:currentUser.uid,candidate,createdAt:serverTimestamp()},{merge:false});alert("Your vote has been recorded.");loadElections()}catch(e){alert("Vote could not be recorded. You may already have voted, or the election may be closed. "+e.message)}}
-async function toggleElection(id,state){if(!requireAdmin())return;try{await updateDoc(refDoc("familyElections",id),{status:state==="open"?"closed":"open",updatedAt:serverTimestamp()});loadElections()}catch(e){alert(e.message)}}
+// Family leadership and occasion committees
+$("leaderForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("familyLeadership"),{name:$("leaderName").value.trim(),position:$("leaderPosition").value,phone:$("leaderPhone").value.trim(),createdAt:serverTimestamp(),createdBy:currentUser.email});$("leaderForm").reset();loadCommittees()}catch(x){alert("Could not save leadership member: "+x.message)}};
+$("occasionCommitteeForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("occasionCommittees"),{occasion:$("committeeOccasion").value.trim(),leader:$("committeeLeader").value.trim(),secretary:$("committeeSecretary").value.trim(),treasurer:$("committeeTreasurer").value.trim(),members:$("committeeMembers").value.split("\\n").map(s=>s.trim()).filter(Boolean),duties:$("committeeDuties").value.trim(),date:$("committeeDate").value,venue:$("committeeVenue").value.trim(),status:$("committeeStatus").value,createdAt:serverTimestamp(),createdBy:currentUser.email});$("occasionCommitteeForm").reset();loadCommittees()}catch(x){alert("Could not save committee: "+x.message)}};
+async function loadCommittees(){if(!requireApproved())return;try{const leaders=await rows("familyLeadership"),teams=await rows("occasionCommittees");$("leadersList").innerHTML=leaders.length?leaders.map(x=>`<div class="item"><strong>👤 ${esc(x.name)}</strong><p>${esc(x.position)}</p><p class="small">${esc(x.phone||"")}</p>${isAdmin?`<button class="danger" data-leader-del="${esc(x.id)}">Remove</button>`:""}</div>`).join(""):"<p>No leadership members recorded yet.</p>";$("occasionCommitteesList").innerHTML=teams.length?teams.map(x=>`<div class="item"><strong>🎉 ${esc(x.occasion)}</strong><span class="badge">${esc(x.status||"Planning")}</span><p>👑 Leader: ${esc(x.leader)}</p><p>📝 Secretary: ${esc(x.secretary||"Not assigned")} · 💰 Treasurer: ${esc(x.treasurer||"Not assigned")}</p><p>👥 Members: ${esc((x.members||[]).join(", ")||"Not listed")}</p><p>📅 ${esc(x.date||"Date pending")} · 📍 ${esc(x.venue||"Venue pending")}</p><p><b>Responsibilities:</b> ${esc(x.duties||"Not specified")}</p>${isAdmin?`<button class="danger" data-team-del="${esc(x.id)}">Delete Committee</button>`:""}</div>`).join(""):"<p>No occasion committees have been created yet.</p>";$("leadersList").querySelectorAll("[data-leader-del]").forEach(b=>b.onclick=async()=>{if(confirm("Remove this leadership record?")){await deleteDoc(refDoc("familyLeadership",b.dataset.leaderDel));loadCommittees()}});$("occasionCommitteesList").querySelectorAll("[data-team-del]").forEach(b=>b.onclick=async()=>{if(confirm("Delete this occasion committee?")){await deleteDoc(refDoc("occasionCommittees",b.dataset.teamDel));loadCommittees()}})}catch(e){$("leadersList").textContent="Committee data unavailable: "+e.message}}
+
+// Meeting minutes and independent attendance records
+function attendanceRow(name="",state="Present"){const wrap=document.createElement("div");wrap.className="two attendance-row";const n=document.createElement("input");n.className="attendance-name";n.placeholder="Family member name";n.value=name;const s=document.createElement("select");s.className="attendance-status";["Present","Absent","Apology","Late"].forEach(v=>{const o=document.createElement("option");o.value=v;o.textContent=v;s.appendChild(o)});s.value=state;const del=document.createElement("button");del.type="button";del.className="danger";del.textContent="Remove row";del.onclick=()=>wrap.remove();wrap.append(n,s,del);$("attendanceBuilder").appendChild(wrap)}
+function populateAttendanceNames(){document.querySelectorAll(".attendance-name").forEach(inp=>{if(inp.dataset.populated)return;inp.dataset.populated="1";if(familyDirectory.length){const dl=document.createElement("datalist");dl.id="familyNames";familyDirectory.forEach(m=>{const o=document.createElement("option");o.value=m.name||"";dl.appendChild(o)});document.body.appendChild(dl);inp.setAttribute("list","familyNames")}})}
+$("addAttendanceRow").onclick=()=>attendanceRow();
+$("makeSummaryButton").onclick=()=>{const raw=$("meetingProceedings").value.trim();if(!raw)return alert("Enter the meeting proceedings first.");const sentences=raw.match(/[^.!?]+[.!?]?/g)||[raw];let summary=sentences.map(x=>x.trim()).filter(Boolean).slice(0,4).join(" ");if(summary.length>850)summary=summary.slice(0,847)+"...";$("meetingSummary").value=summary;};
+$("minutesForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const attendance=[...document.querySelectorAll(".attendance-row")].map(r=>({name:r.querySelector(".attendance-name").value.trim(),status:r.querySelector(".attendance-status").value})).filter(x=>x.name);if(!attendance.length&&!confirm("No attendance names have been entered. Save minutes without an attendance list?"))return;try{await addDoc(col("familyMeetingMinutes"),{title:$("meetingTitle").value.trim(),date:$("meetingDate").value,venue:$("meetingVenue").value.trim(),chairperson:$("meetingChair").value.trim(),secretary:$("meetingSecretary").value.trim(),attendance,proceedings:$("meetingProceedings").value.trim(),summary:$("meetingSummary").value.trim(),resolutions:$("meetingResolutions").value.trim(),actionPoints:$("meetingActions").value.trim(),createdBy:currentUser.email,createdAt:serverTimestamp()});$("minutesForm").reset();$("attendanceBuilder").innerHTML="";await loadMinutes();alert("Meeting minutes and attendance register saved.")}catch(x){alert("Could not save minutes: "+x.message)}};
+async function loadMinutes(){if(!requireApproved())return;try{const a=await rows("familyMeetingMinutes");a.sort((x,y)=>String(y.date||"").localeCompare(String(x.date||"")));$("minutesList").innerHTML=a.length?a.map(m=>{const at=m.attendance||[],present=at.filter(x=>x.status==="Present").length,absent=at.filter(x=>x.status==="Absent").length,apology=at.filter(x=>x.status==="Apology").length,late=at.filter(x=>x.status==="Late").length;return `<div class="item"><strong>📝 ${esc(m.title)}</strong><p>📅 ${esc(m.date||"")} · 📍 ${esc(m.venue||"Not specified")}</p><p>Chairperson: ${esc(m.chairperson||"Not recorded")} · Secretary: ${esc(m.secretary||"Not recorded")}</p><div class="stats"><div class="stat">✅ Present<br><b>${present}</b></div><div class="stat">❌ Absent<br><b>${absent}</b></div><div class="stat">📨 Apologies<br><b>${apology}</b></div><div class="stat">⏰ Late<br><b>${late}</b></div></div><details><summary><b>👥 View attendance register (${at.length})</b></summary>${at.map(x=>`<p>${esc(x.name)} — ${esc(x.status)}</p>`).join("")||"<p>No attendance recorded.</p>"}</details><details><summary><b>📖 Meeting proceedings</b></summary><p>${esc(m.proceedings||"Not recorded")}</p></details><details><summary><b>✨ Meeting summary</b></summary><p>${esc(m.summary||"No summary entered")}</p></details><details><summary><b>📌 Resolutions & decisions</b></summary><p>${esc(m.resolutions||"None recorded")}</p></details><details><summary><b>✅ Action points</b></summary><p>${esc(m.actionPoints||"None recorded")}</p></details>${isAdmin?`<button class="danger" data-minutes-del="${esc(m.id)}">Delete Minutes</button>`:""}<button class="secondary" data-minutes-share="${esc(m.id)}">Share Summary</button></div>`}).join(""):"<p>No meeting minutes have been saved yet.</p>";$("minutesList").querySelectorAll("[data-minutes-del]").forEach(b=>b.onclick=async()=>{if(confirm("Delete this meeting record?")){await deleteDoc(refDoc("familyMeetingMinutes",b.dataset.minutesDel));loadMinutes()}});$("minutesList").querySelectorAll("[data-minutes-share]").forEach(b=>b.onclick=()=>shareMinutes(b.dataset.minutesShare,a))}catch(e){$("minutesList").textContent="Minutes unavailable: "+e.message}}
+function shareMinutes(id,a){const m=a.find(x=>x.id===id);if(!m)return;const at=m.attendance||[];const txt=`MATHUKU FAMILY — ${m.title}\nDate: ${m.date||""}\nVenue: ${m.venue||""}\nChairperson: ${m.chairperson||""}\nSecretary: ${m.secretary||""}\n\nATTENDANCE\n${at.map(x=>`${x.name}: ${x.status}`).join("\n")}\n\nSUMMARY\n${m.summary||"Not entered"}\n\nRESOLUTIONS\n${m.resolutions||"Not entered"}\n\nACTION POINTS\n${m.actionPoints||"Not entered"}`;if(navigator.share)navigator.share({title:"Mathuku Family Meeting Minutes",text:txt}).catch(()=>{});else navigator.clipboard.writeText(txt).then(()=>alert("Minutes summary copied."),()=>prompt("Copy minutes summary",txt))}
 
 $("copyTillButton").onclick=async()=>{try{await navigator.clipboard.writeText("3188406");alert("Till number copied: 3188406")}catch(e){prompt("Copy this Till number","3188406")}};
-$("themeButton").onclick=()=>{document.body.classList.toggle("light");localStorage.setItem("mathukuTheme",document.body.classList.contains("light")?"light":"dark")};
-if(localStorage.getItem("mathukuTheme")==="light")document.body.classList.add("light");
+$("themeButton").onclick=()=>{document.body.classList.toggle("dark");localStorage.setItem("mathukuTheme",document.body.classList.contains("dark")?"dark":"light")};
+if(localStorage.getItem("mathukuTheme")==="dark")document.body.classList.add("dark");
 if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.warn));
 </script>
-</body></html>
+</body>
+</html>
