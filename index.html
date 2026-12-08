@@ -290,6 +290,16 @@ import {
   signOut
 } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
 
+import {
+  getFirestore,
+  collection,
+  addDoc,
+  getDocs,
+  deleteDoc,
+  doc,
+  serverTimestamp
+} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
+
 const firebaseConfig = {
   apiKey: "AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",
   authDomain: "mathuku-family-2610.firebaseapp.com",
@@ -302,6 +312,7 @@ const firebaseConfig = {
 
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
+const db = getFirestore(app);
 const provider = new GoogleAuthProvider();
 
 provider.setCustomParameters({
