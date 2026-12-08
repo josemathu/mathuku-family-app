@@ -13,7 +13,11 @@
 <link rel="apple-touch-icon" href="./mathuku-icon-192(1).png">
 
 <style>
-* { box-sizing: border-box; margin: 0; padding: 0; }
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
 
 body {
   font-family: Arial, sans-serif;
@@ -52,7 +56,6 @@ header {
 
 .auth-area h2 {
   margin-bottom: 10px;
-  color: #171717;
 }
 
 .auth-area p {
@@ -107,7 +110,9 @@ header {
   font-size: 14px;
 }
 
-main { padding: 0 18px 30px; }
+main {
+  padding: 0 18px 30px;
+}
 
 .section-title {
   margin: 25px 0 15px;
@@ -135,9 +140,19 @@ main { padding: 0 18px 30px; }
   margin-bottom: 10px;
 }
 
-.card h3 { font-size: 14px; margin-bottom: 6px; }
-.card p { color: #777; font-size: 11px; }
-.card:active { border-color: #d6a632; }
+.card h3 {
+  font-size: 14px;
+  margin-bottom: 6px;
+}
+
+.card p {
+  color: #777;
+  font-size: 11px;
+}
+
+.card:active {
+  border-color: #d6a632;
+}
 
 .notice {
   background: white;
@@ -151,6 +166,24 @@ main { padding: 0 18px 30px; }
   color: #666;
   font-size: 13px;
   margin-top: 7px;
+  line-height: 1.5;
+}
+
+.member-input {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border: 1px solid #ddd;
+  border-radius: 7px;
+  font-size: 15px;
+  background: white;
+}
+
+.member-label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  font-size: 14px;
 }
 
 .install-area {
@@ -177,7 +210,9 @@ footer {
   font-size: 12px;
 }
 
-.gold { color: #d6a632; }
+.gold {
+  color: #d6a632;
+}
 </style>
 </head>
 
@@ -244,98 +279,8 @@ footer {
       <div class="emoji">💬</div>
       <h3>Family Chat</h3>
       <p>Connect with relatives</p>
-    </div> 
-    
-<section id="familyMembersSection" style="display:none; margin-top:25px;">
-  <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
+    </div>
 
-  <div class="notice">
-    <h3>Add Family Member</h3>
-
-    <input id="memberName" type="text"
-      placeholder="Full Name"
-      style="width:100%;padding:12px;margin-top:12px;border:1px solid #ddd;border-radius:7px;">
-
-    <input id="memberPhone" type="tel"
-      placeholder="Phone Number"
-      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
-
-    <select id="memberRelation"
-      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
-      <option value="">Select Relationship</option>
-      <option>Brother</option>
-      <option>Sister</option>
-      <option>Husband</option>
-      <option>Wife</option>
-      <option>Son</option>
-      <option>Daughter</option>
-      <option>Child</option>
-      <option>Grandchild</option>
-      <option>Other Relative</option>
-    </select>
-
-    <label style="display:block;margin-top:15px;font-weight:bold;">
-      Parent / Household Member
-    </label>
-
-    <select id="memberParent"
-      style="width:100%;padding:12px;margin-top:8px;border:1px solid #ddd;border-radius:7px;">
-      <option value="">No parent selected</option>
-    </select>
-
-    <label style="display:block;margin-top:15px;font-weight:bold;">
-      Who is registering this member?
-    </label>
-
-    <select id="memberRegisteredBy"
-      style="width:100%;padding:12px;margin-top:8px;border:1px solid #ddd;border-radius:7px;">
-      <option value="Self">Self</option>
-      <option value="Administrator">Administrator</option>
-      <option value="Child/Relative">Child or Relative</option>
-    </select>
-
-    <button onclick="addFamilyMember()" class="auth-button">
-      Save Family Member
-    </button>
-
-    <p id="memberStatus" style="margin-top:12px;"></p>
-  </div>
-
-  <h3 style="margin-top:20px;">Family Directory</h3>
-  <div id="familyMembersList"></div>
-
-  <button class="auth-button" onclick="closeFamilyMembers()">
-    Close Family Members
-  </button>
-</section>
-  <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
-
-  <div class="notice">
-    <h3>Add Family Member</h3>
-
-    <input id="memberName" type="text" placeholder="Full Name"
-      style="width:100%;padding:12px;margin-top:12px;border:1px solid #ddd;border-radius:7px;">
-
-    <input id="memberPhone" type="tel" placeholder="Phone Number"
-      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
-
-    <input id="memberRelation" type="text" placeholder="Relationship (e.g. Brother, Sister)"
-      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
-
-    <button onclick="addFamilyMember()" class="auth-button">
-      Save Family Member
-    </button>
-
-    <p id="memberStatus"></p>
-  </div>
-
-  <h3 style="margin-top:20px;">Family Directory</h3>
-  <div id="familyMembersList"></div>
-
-  <button class="auth-button" onclick="closeFamilyMembers()">
-    Close Family Members
-  </button>
-</section>
     <div class="card" onclick="openSection('Family Gallery')">
       <div class="emoji">📸</div>
       <h3>Family Gallery</h3>
@@ -343,6 +288,77 @@ footer {
     </div>
 
   </div>
+
+  <!-- FAMILY MEMBERS SECTION -->
+
+  <section id="familyMembersSection" style="display:none; margin-top:25px;">
+
+    <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
+
+    <div class="notice">
+      <h3>Add Family Member</h3>
+
+      <input
+        id="memberName"
+        class="member-input"
+        type="text"
+        placeholder="Full Name"
+      >
+
+      <input
+        id="memberPhone"
+        class="member-input"
+        type="tel"
+        placeholder="Phone Number"
+      >
+
+      <select id="memberRelation" class="member-input">
+        <option value="">Select Relationship</option>
+        <option>Brother</option>
+        <option>Sister</option>
+        <option>Husband</option>
+        <option>Wife</option>
+        <option>Son</option>
+        <option>Daughter</option>
+        <option>Child</option>
+        <option>Grandchild</option>
+        <option>Other Relative</option>
+      </select>
+
+      <label class="member-label">
+        Parent / Household Member
+      </label>
+
+      <select id="memberParent" class="member-input">
+        <option value="">No parent selected</option>
+      </select>
+
+      <label class="member-label">
+        Who is registering this member?
+      </label>
+
+      <select id="memberRegisteredBy" class="member-input">
+        <option value="Self">Self</option>
+        <option value="Administrator">Administrator</option>
+        <option value="Child/Relative">Child or Relative</option>
+      </select>
+
+      <button onclick="addFamilyMember()" class="auth-button">
+        Save Family Member
+      </button>
+
+      <p id="memberStatus" style="margin-top:12px;"></p>
+    </div>
+
+    <h3 style="margin-top:20px;">Family Directory</h3>
+
+    <div id="familyMembersList"></div>
+
+    <button class="auth-button" onclick="closeFamilyMembers()">
+      Close Family Members
+    </button>
+
+  </section>
 
   <h2 class="section-title">Family Noticeboard</h2>
 
@@ -353,6 +369,7 @@ footer {
       and commitment to our family.
     </p>
   </div>
+
 </main>
 
 <div class="install-area">
@@ -363,12 +380,17 @@ footer {
 
 <footer>
   <p class="gold">MATHUKU FAMILY</p>
-  <p style="margin-top:8px">United in Love • Strengthened by Faith</p>
+  <p style="margin-top:8px">
+    United in Love • Strengthened by Faith
+  </p>
   <p style="margin-top:8px">© 2026 Mathuku Family</p>
 </footer>
 
 <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+
+import {
+  initializeApp
+} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
 
 import {
   getAuth,
@@ -390,6 +412,9 @@ import {
   serverTimestamp
 } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
 
+
+/* FIREBASE CONFIGURATION */
+
 const firebaseConfig = {
   apiKey: "AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",
   authDomain: "mathuku-family-2610.firebaseapp.com",
@@ -400,6 +425,9 @@ const firebaseConfig = {
   measurementId: "G-YYKPBKDBDP"
 };
 
+
+/* START FIREBASE */
+
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
@@ -409,13 +437,20 @@ provider.setCustomParameters({
   prompt: "select_account"
 });
 
+
+/* PAGE ELEMENTS */
+
 const googleButton = document.getElementById("googleButton");
 const signOutButton = document.getElementById("signOutButton");
 const authStatus = document.getElementById("authStatus");
 
 let authReady = false;
 
+
+/* CHECK SIGN-IN STATUS */
+
 onAuthStateChanged(auth, user => {
+
   authReady = true;
 
   if (user) {
@@ -427,105 +462,120 @@ onAuthStateChanged(auth, user => {
     googleButton.hidden = false;
     signOutButton.hidden = true;
   }
+
+}, error => {
+
+  console.error("Authentication status error:", error);
+
+  authReady = true;
+
+  authStatus.textContent =
+    "Authentication error: " + error.message;
+
 });
 
+
+/* GOOGLE SIGN-IN */
+
 googleButton.addEventListener("click", async () => {
+
   googleButton.disabled = true;
   authStatus.textContent = "Connecting to Google...";
 
   try {
+
     await setPersistence(auth, browserLocalPersistence);
+
     const result = await signInWithPopup(auth, provider);
 
-    authStatus.textContent = "Welcome " + result.user.email;
+    authStatus.textContent =
+      "Welcome " + result.user.email;
+
   } catch (error) {
+
     console.error("Google sign-in error:", error);
 
     authStatus.textContent =
       "Sign-in error: " + error.code + " - " + error.message;
 
+  } finally {
+
     googleButton.disabled = false;
+
   }
+
 });
 
+
+/* SIGN OUT */
+
 signOutButton.addEventListener("click", async () => {
+
   signOutButton.disabled = true;
 
   try {
+
     await signOut(auth);
+
     authStatus.textContent = "You have signed out.";
+
   } catch (error) {
+
     authStatus.textContent =
-      "Sign-out error: " + error.code + " - " + error.message;
+      "Sign-out error: " + error.message;
+
   } finally {
+
     signOutButton.disabled = false;
+
   }
+
 });
 
 
+/* ADD FAMILY MEMBER */
+
 window.addFamilyMember = async function() {
+
   if (!auth.currentUser) {
     alert("Please sign in first.");
     return;
   }
 
-  const name = document.getElementById("memberName").value.trim();
-  const phone = document.getElementById("memberPhone").value.trim();
-  const relation = document.getElementById("memberRelation").value.trim();
-  const status = document.getElementById("memberStatus");
+  const name =
+    document.getElementById("memberName").value.trim();
+
+  const phone =
+    document.getElementById("memberPhone").value.trim();
+
+  const relation =
+    document.getElementById("memberRelation").value;
+
+  const parentId =
+    document.getElementById("memberParent").value;
+
+  const registeredBy =
+    document.getElementById("memberRegisteredBy").value;
+
+  const status =
+    document.getElementById("memberStatus");
+
 
   if (!name || !phone || !relation) {
-    status.textContent = "Please fill in all three fields.";
+
+    status.textContent =
+      "Please enter the name, phone and relationship.";
+
     return;
+
   }
 
   status.textContent = "Saving family member...";
 
   try {
+
     await addDoc(collection(db, "familyMembers"), {
-      name: name,
-      phone: phone,
-      relation: relation,
-      addedBy: auth.currentUser.uid,
-      createdAt: serverTimestamp()
-    });
 
-    document.getElementById("memberName").value = "";
-    document.getElementById("memberPhone").value = "";
-    document.getElementById("memberRelation").value = "";
-
-    status.textContent = "Family member saved successfully!";
-    await loadFamilyMembers();
-
-  } catch (error) {
-    console.error(error);
-    status.textContent = "Error saving: " + error.message;
-  }
-};
-
-
-window.addFamilyMember = async function() {
-  if (!auth.currentUser) {
-    alert("Please sign in first.");
-    return;
-  }
-
-  const name = document.getElementById("memberName").value.trim();
-  const phone = document.getElementById("memberPhone").value.trim();
-  const relation = document.getElementById("memberRelation").value;
-  const parentId = document.getElementById("memberParent").value;
-  const registeredBy = document.getElementById("memberRegisteredBy").value;
-  const status = document.getElementById("memberStatus");
-
-  if (!name || !phone || !relation) {
-    status.textContent = "Please enter the name, phone and relationship.";
-    return;
-  }
-
-  status.textContent = "Saving family member...";
-
-  try {
-    await addDoc(collection(db, "familyMembers"), {
       name: name,
       phone: phone,
       relation: relation,
@@ -533,7 +583,9 @@ window.addFamilyMember = async function() {
       registeredBy: registeredBy,
       addedBy: auth.currentUser.uid,
       createdAt: serverTimestamp()
+
     });
+
 
     document.getElementById("memberName").value = "";
     document.getElementById("memberPhone").value = "";
@@ -541,209 +593,307 @@ window.addFamilyMember = async function() {
     document.getElementById("memberParent").value = "";
     document.getElementById("memberRegisteredBy").value = "Self";
 
-    status.textContent = "Family member saved successfully!";
+    status.textContent =
+      "Family member saved successfully!";
 
     await loadFamilyMembers();
 
   } catch (error) {
-    console.error(error);
-    status.textContent = "Error saving: " + error.message;
+
+    console.error("Save member error:", error);
+
+    status.textContent =
+      "Error saving: " + error.message;
+
   }
+
 };
 
-  try {
-    const snapshot = await getDocs(collection(db, "familyMembers"));
-    list.replaceChildren();
 
-    if (snapshot.empty) {
-      list.textContent = "No family members added yet.";
-      return;
-    }
-
-    snapshot.forEach(memberDoc => {
-      const member = memberDoc.data();
-
-      const card = document.createElement("div");
-      card.className = "notice";
-      card.style.marginTop = "12px";
-
-      const name = document.createElement("strong");
-      name.textContent = member.name || "Unnamed member";
-
-      const details = document.createElement("p");
-      details.textContent =
-        "Phone: " + (member.phone || "") +
-        " | Relationship: " + (member.relation || "");
-
-      const deleteButton = document.createElement("button");
-      deleteButton.className = "auth-button";
-      deleteButton.textContent = "Delete Member";
-
-      deleteButton.addEventListener("click", async () => {
-        if (!confirm("Are you sure you want to delete this member?")) return;
-
-        try {
-          await deleteDoc(doc(db, "familyMembers", memberDoc.id));
-          await loadFamilyMembers();
-        } catch (error) {
-          alert("Could not delete member: " + error.message);
-        }
-      });
-
-      card.append(name, details, deleteButton);
-      list.appendChild(card);
-    });
-
-  } catch (error) {
-    console.error(error);
-    list.textContent = "Error loading members: " + error.message;
-  }
-};
+/* LOAD FAMILY MEMBERS */
 
 window.loadFamilyMembers = async function() {
-  const list = document.getElementById("familyMembersList");
-  const parentSelect = document.getElementById("memberParent");
+
+  const list =
+    document.getElementById("familyMembersList");
+
+  const parentSelect =
+    document.getElementById("memberParent");
 
   list.textContent = "Loading family members...";
 
   try {
-    const snapshot = await getDocs(collection(db, "familyMembers"));
+
+    const snapshot =
+      await getDocs(collection(db, "familyMembers"));
+
     const members = snapshot.docs.map(memberDoc => ({
+
       id: memberDoc.id,
       ...memberDoc.data()
+
     }));
 
-    // Populate parent dropdown
+
+    /* FILL PARENT DROPDOWN */
+
     parentSelect.replaceChildren();
 
     const emptyOption = document.createElement("option");
+
     emptyOption.value = "";
     emptyOption.textContent = "No parent selected";
+
     parentSelect.appendChild(emptyOption);
 
+
     members.forEach(member => {
+
       const option = document.createElement("option");
+
       option.value = member.id;
-      option.textContent = member.name || "Unnamed member";
+      option.textContent =
+        member.name || "Unnamed member";
+
       parentSelect.appendChild(option);
+
     });
+
+
+    /* SHOW FAMILY DIRECTORY */
 
     list.replaceChildren();
 
     if (members.length === 0) {
+
       list.textContent = "No family members added yet.";
+
       return;
+
     }
 
+
     const memberNames = {};
-    members.forEach(member => {
-      memberNames[member.id] = member.name || "Unnamed member";
-    });
 
     members.forEach(member => {
+
+      memberNames[member.id] =
+        member.name || "Unnamed member";
+
+    });
+
+
+    members.forEach(member => {
+
       const card = document.createElement("div");
+
       card.className = "notice";
       card.style.marginTop = "12px";
 
+
       const name = document.createElement("strong");
-      name.textContent = member.name || "Unnamed member";
+
+      name.textContent =
+        member.name || "Unnamed member";
+
 
       const details = document.createElement("p");
+
       details.textContent =
         "Phone: " + (member.phone || "Not provided") +
-        " | Relationship: " + (member.relation || "Not specified");
+        " | Relationship: " +
+        (member.relation || "Not specified");
+
 
       const parent = document.createElement("p");
+
       parent.style.marginTop = "6px";
-      parent.textContent = "Parent / Household: " +
-        (member.parentId ? (memberNames[member.parentId] || "Not found") : "Not selected");
+
+      parent.textContent =
+        "Parent / Household: " +
+        (member.parentId
+          ? (memberNames[member.parentId] || "Not found")
+          : "Not selected");
+
 
       const registered = document.createElement("p");
+
       registered.style.marginTop = "6px";
-      registered.textContent = "Registered by: " +
+
+      registered.textContent =
+        "Registered by: " +
         (member.registeredBy || "Previous registration");
 
+
       const deleteButton = document.createElement("button");
+
       deleteButton.className = "auth-button";
       deleteButton.textContent = "Delete Member";
 
+
       deleteButton.addEventListener("click", async () => {
-        if (!confirm("Are you sure you want to delete this member?")) return;
+
+        if (!confirm("Are you sure you want to delete this member?")) {
+          return;
+        }
 
         try {
-          await deleteDoc(doc(db, "familyMembers", member.id));
+
+          await deleteDoc(
+            doc(db, "familyMembers", member.id)
+          );
+
           await loadFamilyMembers();
+
         } catch (error) {
-          alert("Could not delete member: " + error.message);
+
+          alert(
+            "Could not delete member: " + error.message
+          );
+
         }
+
       });
 
-      card.append(name, details, parent, registered, deleteButton);
+
+      card.append(
+        name,
+        details,
+        parent,
+        registered,
+        deleteButton
+      );
+
       list.appendChild(card);
+
     });
 
   } catch (error) {
-    console.error(error);
-    list.textContent = "Error loading members: " + error.message;
+
+    console.error("Load members error:", error);
+
+    list.textContent =
+      "Error loading members: " + error.message;
+
   }
+
 };
+
+
+/* CLOSE FAMILY MEMBERS */
 
 window.closeFamilyMembers = function() {
-  document.getElementById("familyMembersSection").style.display = "none";
+
+  document.getElementById("familyMembersSection")
+    .style.display = "none";
+
 };
 
+
+/* OPEN DASHBOARD SECTIONS */
+
 window.openSection = function(section) {
+
   if (!auth.currentUser) {
+
     alert("Please sign in first.");
+
     return;
+
   }
 
   if (section === "Family Members") {
-    document.getElementById("familyMembersSection").style.display = "block";
+
+    document.getElementById("familyMembersSection")
+      .style.display = "block";
+
     window.loadFamilyMembers();
-    document.getElementById("familyMembersSection").scrollIntoView({
-      behavior: "smooth"
-    });
+
+    document.getElementById("familyMembersSection")
+      .scrollIntoView({
+        behavior: "smooth"
+      });
+
   } else {
+
     alert(section + " section coming soon!");
+
   }
+
 };
 
+
+/* FIREBASE CONNECTION CHECK */
+
 setTimeout(() => {
+
   if (!authReady) {
+
     authStatus.textContent =
       "Unable to connect to Firebase. Please refresh and try again.";
+
   }
+
 }, 10000);
+
 </script>
 
+
 <script>
+
+/* INSTALL APP */
+
 let installPrompt;
-const installButton = document.getElementById("installButton");
+
+const installButton =
+  document.getElementById("installButton");
 
 window.addEventListener("beforeinstallprompt", event => {
+
   event.preventDefault();
+
   installPrompt = event;
+
   installButton.hidden = false;
+
 });
 
+
 installButton.addEventListener("click", async () => {
+
   if (!installPrompt) return;
 
   installPrompt.prompt();
+
   await installPrompt.userChoice;
 
   installPrompt = null;
+
   installButton.hidden = true;
+
 });
 
+
+/* REGISTER SERVICE WORKER */
+
 if ("serviceWorker" in navigator) {
+
   window.addEventListener("load", () => {
+
     navigator.serviceWorker.register("./service-worker.js")
-      .then(() => console.log("Mathuku Family is ready"))
-      .catch(error => console.error("Service worker error:", error));
+
+      .then(() => {
+        console.log("Mathuku Family is ready");
+      })
+
+      .catch(error => {
+        console.error("Service worker error:", error);
+      });
+
   });
+
 }
+
 </script>
 
 </body>
