@@ -245,7 +245,70 @@ footer {
       <h3>Family Chat</h3>
       <p>Connect with relatives</p>
     </div> 
-    <section id="familyMembersSection" style="display:none; margin-top:25px;">
+    
+<section id="familyMembersSection" style="display:none; margin-top:25px;">
+  <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
+
+  <div class="notice">
+    <h3>Add Family Member</h3>
+
+    <input id="memberName" type="text"
+      placeholder="Full Name"
+      style="width:100%;padding:12px;margin-top:12px;border:1px solid #ddd;border-radius:7px;">
+
+    <input id="memberPhone" type="tel"
+      placeholder="Phone Number"
+      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
+
+    <select id="memberRelation"
+      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
+      <option value="">Select Relationship</option>
+      <option>Brother</option>
+      <option>Sister</option>
+      <option>Husband</option>
+      <option>Wife</option>
+      <option>Son</option>
+      <option>Daughter</option>
+      <option>Child</option>
+      <option>Grandchild</option>
+      <option>Other Relative</option>
+    </select>
+
+    <label style="display:block;margin-top:15px;font-weight:bold;">
+      Parent / Household Member
+    </label>
+
+    <select id="memberParent"
+      style="width:100%;padding:12px;margin-top:8px;border:1px solid #ddd;border-radius:7px;">
+      <option value="">No parent selected</option>
+    </select>
+
+    <label style="display:block;margin-top:15px;font-weight:bold;">
+      Who is registering this member?
+    </label>
+
+    <select id="memberRegisteredBy"
+      style="width:100%;padding:12px;margin-top:8px;border:1px solid #ddd;border-radius:7px;">
+      <option value="Self">Self</option>
+      <option value="Administrator">Administrator</option>
+      <option value="Child/Relative">Child or Relative</option>
+    </select>
+
+    <button onclick="addFamilyMember()" class="auth-button">
+      Save Family Member
+    </button>
+
+    <p id="memberStatus" style="margin-top:12px;"></p>
+  </div>
+
+  <h3 style="margin-top:20px;">Family Directory</h3>
+  <div id="familyMembersList"></div>
+
+  <button class="auth-button" onclick="closeFamilyMembers()">
+    Close Family Members
+  </button>
+</section>
+ style="display:none; margin-top:25px;">
   <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
 
   <div class="notice">
