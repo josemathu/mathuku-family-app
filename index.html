@@ -504,7 +504,54 @@ window.addFamilyMember = async function() {
   }
 };
 
-window.loadFamilyMembers = async function() {
+
+window.addFamilyMember = async function() {
+  if (!auth.currentUser) {
+    alert("Please sign in first.");
+    return;
+  }
+
+  const name = document.getElementById("memberName").value.trim();
+  const phone = document.getElementById("memberPhone").value.trim();
+  const relation = document.getElementById("memberRelation").value;
+  const parentId = document.getElementById("memberParent").value;
+  const registeredBy = document.getElementById("memberRegisteredBy").value;
+  const status = document.getElementById("memberStatus");
+
+  if (!name || !phone || !relation) {
+    status.textContent = "Please enter the name, phone and relationship.";
+    return;
+  }
+
+  status.textContent = "Saving family member...";
+
+  try {
+    await addDoc(collection(db, "familyMembers"), {
+      name: name,
+      phone: phone,
+      relation: relation,
+      parentId: parentId,
+      registeredBy: registeredBy,
+      addedBy: auth.currentUser.uid,
+      createdAt: serverTimestamp()
+    });
+
+    document.getElementById("memberName").value = "";
+    document.getElementById("memberPhone").value = "";
+    document.getElementById("memberRelation").value = "";
+    document.getElementById("memberParent").value = "";
+    document.getElementById("memberRegisteredBy").value = "Self";
+
+    status.textContent = "Family member saved successfully!";
+
+    await loadFamilyMembers();
+
+  } catch (error) {
+    console.error(error);
+    status.textContent = "Error saving: " + error.message;
+  }
+};
+
   const list = document.getElementById("familyMembersList");
   list.textContent = "Loading family members...";
 
