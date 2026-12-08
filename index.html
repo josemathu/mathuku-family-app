@@ -244,8 +244,36 @@ footer {
       <div class="emoji">💬</div>
       <h3>Family Chat</h3>
       <p>Connect with relatives</p>
-    </div>
+    </div> 
+    <section id="familyMembersSection" style="display:none; margin-top:25px;">
+  <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
 
+  <div class="notice">
+    <h3>Add Family Member</h3>
+
+    <input id="memberName" type="text" placeholder="Full Name"
+      style="width:100%;padding:12px;margin-top:12px;border:1px solid #ddd;border-radius:7px;">
+
+    <input id="memberPhone" type="tel" placeholder="Phone Number"
+      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
+
+    <input id="memberRelation" type="text" placeholder="Relationship (e.g. Brother, Sister)"
+      style="width:100%;padding:12px;margin-top:10px;border:1px solid #ddd;border-radius:7px;">
+
+    <button onclick="addFamilyMember()" class="auth-button">
+      Save Family Member
+    </button>
+
+    <p id="memberStatus"></p>
+  </div>
+
+  <h3 style="margin-top:20px;">Family Directory</h3>
+  <div id="familyMembersList"></div>
+
+  <button class="auth-button" onclick="closeFamilyMembers()">
+    Close Family Members
+  </button>
+</section>
     <div class="card" onclick="openSection('Family Gallery')">
       <div class="emoji">📸</div>
       <h3>Family Gallery</h3>
