@@ -2,432 +2,263 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080808">
-<meta name="description" content="Mathuku Family - United in Love, Strengthened by Faith">
+<meta name="description" content="Mathuku Family — United in Love, Strengthened by Faith">
 <title>Mathuku Family</title>
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" href="./mathuku-logo.png">
+<link rel="icon" type="image/png" sizes="96x96" href="./mathuku-favicon.png">
+<link rel="apple-touch-icon" href="./mathuku-apple-touch-icon.png">
 <style>
-:root{--gold:#d6ad45;--dark:#080808;--panel:#171717;--muted:#bdb6a6;--line:#3b3322}
-*{box-sizing:border-box}
-body{margin:0;background:#0b0b0b;color:#f7f3e9;font-family:Arial,sans-serif;font-size:16px;line-height:1.5}
-header{background:#050505;border-bottom:2px solid var(--gold);padding:20px 16px;text-align:center}
-header h1{margin:0;color:var(--gold);font-size:27px}
-header p{margin:5px 0 0;color:#ddd}
-main{max-width:900px;margin:auto;padding:16px}
-.panel,.section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
-h2,h3{color:var(--gold);margin-top:0}
-h2{font-size:22px}
-h3{font-size:18px}
-p{margin:8px 0}
-.small{color:var(--muted);font-size:14px}
-input,select,textarea{display:block;width:100%;padding:13px;margin:10px 0;background:#090909;color:#fff;border:1px solid #66552e;border-radius:8px;font-size:16px}
-textarea{min-height:90px;resize:vertical}
-button,.btn{display:inline-block;background:var(--gold);color:#111;border:0;border-radius:8px;padding:12px 16px;font-size:15px;font-weight:bold;text-decoration:none;margin:5px 4px 5px 0;cursor:pointer}
-button.secondary,.btn.secondary{background:#333;color:#fff;border:1px solid #666}
-button.danger{background:#8d2929;color:white}
-button:disabled{opacity:.55}
-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:15px 0}
-nav button{margin:0;min-height:48px}
-.section{display:none}
-.section.active{display:block}
-.item{border:1px solid #51452b;border-radius:10px;padding:13px;margin:12px 0;background:#101010}
-.item strong{color:#f0d58c}
-.actions{margin-top:9px}
-.actions button{font-size:13px;padding:9px 12px}
-a{color:#f0d58c;overflow-wrap:anywhere}
-hr{border:0;border-top:1px solid #51452b;margin:16px 0}
-#status{padding:10px;border-radius:8px;background:#252116;color:#f2d88f;margin:10px 0}
-.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
-.gallery-grid img{width:100%;height:150px;object-fit:cover;border-radius:8px;border:1px solid #65552d}
-.hidden{display:none!important}
-footer{text-align:center;color:#aaa;padding:24px 10px;font-size:13px}
-@media(min-width:650px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
+:root{--gold:#d6ad45;--gold2:#f3d98c;--bg:#090909;--panel:#171717;--panel2:#101010;--text:#f7f3e9;--muted:#bdb6a6;--line:#493d25;--danger:#a83b3b}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 Arial,sans-serif}
+body.light{--bg:#f4f0e6;--panel:#fff;--panel2:#f7f3e9;--text:#17140e;--muted:#625b4d;--line:#d7c48d}
+header{background:#050505;border-bottom:2px solid var(--gold);padding:17px 14px;text-align:center}
+header img{width:94px;height:94px;border-radius:50%;object-fit:cover;border:2px solid var(--gold);box-shadow:0 0 18px #d6ad4566}
+header h1{margin:6px 0 0;color:var(--gold);font-size:25px}header p{margin:2px;color:#ddd;font-size:13px}
+main{max-width:1000px;margin:auto;padding:14px}.panel,.section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px;margin:14px 0}
+h2,h3{color:var(--gold);margin:0 0 10px}h2{font-size:21px}h3{font-size:17px}p{margin:7px 0}.small,.muted{color:var(--muted);font-size:13px}
+input,select,textarea{display:block;width:100%;padding:12px;margin:9px 0;background:var(--panel2);color:var(--text);border:1px solid #806a37;border-radius:8px;font-size:16px}
+textarea{min-height:85px}button,.btn{display:inline-block;background:var(--gold);color:#17120a;border:0;border-radius:8px;padding:11px 14px;font-weight:bold;font-size:14px;text-decoration:none;margin:4px 3px 4px 0;cursor:pointer}
+button.secondary,.btn.secondary{background:#343434;color:white;border:1px solid #666}button.danger{background:var(--danger);color:white}button:disabled{opacity:.5}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:13px}nav button{margin:0;min-height:47px}
+.section{display:none}.section.active{display:block}.item{background:var(--panel2);border:1px solid var(--line);border-radius:10px;padding:12px;margin:10px 0;overflow-wrap:anywhere}
+.item strong{color:var(--gold2)}.actions{margin-top:8px}.actions button{font-size:12px;padding:8px 10px}
+.hidden{display:none!important}a{color:var(--gold2);overflow-wrap:anywhere}hr{border:0;border-top:1px solid var(--line);margin:14px 0}
+#status,.notice{background:#282216;color:#f2d88f;padding:10px;border-radius:8px;margin:10px 0}.light #status,.light .notice{background:#f7edcf;color:#4c3908}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:10px}.gallery-grid img{width:100%;height:145px;object-fit:cover;border-radius:8px}
+.badge{display:inline-block;border:1px solid var(--gold);border-radius:20px;padding:2px 9px;color:var(--gold2);font-size:12px}
+footer{text-align:center;color:var(--muted);padding:22px;font-size:12px}
+@media(min-width:680px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}.dashboard{display:grid;grid-template-columns:1fr 1fr;gap:10px}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Mathuku Family</h1>
-  <p>United in Love, Strengthened by Faith</p>
+<img src="./mathuku-icon-192.png" alt="Mathuku Family circular emblem">
+<h1>Mathuku Family</h1><p>United in Love, Strengthened by Faith</p>
 </header>
 <main>
-  <section class="panel" id="loginPanel">
-    <h2>Family Access</h2>
-    <p class="small">Sign in with your Google account to access the family app.</p>
-    <button id="loginButton" onclick="signIn()">Sign in with Google</button>
-    <button id="logoutButton" class="secondary hidden" onclick="signOutUser()">Sign out</button>
-    <div id="status">Please sign in to continue.</div>
-    <p id="signedInAs" class="small"></p>
-  </section>
+<section class="panel" id="loginPanel">
+<h2>Family Access</h2><p class="small">Sign in with your Google account. Family information is available only to approved members.</p>
+<button id="loginButton">Sign in with Google</button><button id="logoutButton" class="secondary hidden">Sign out</button>
+<button id="themeButton" class="secondary">Light / Dark</button>
+<div id="status" role="status">Please sign in to continue.</div><p id="signedInAs" class="small"></p>
+</section>
+<section class="panel hidden" id="accessPanel">
+<h2>Family membership access</h2><p id="accessMessage">Your membership status will appear here.</p>
+<button id="requestAccessButton">Request family access</button><button id="accessLogoutButton" class="secondary">Sign out</button>
+</section>
 
-  <div id="appArea" class="hidden">
-    <section class="panel">
-      <h2>Family Dashboard</h2>
-      <p>Welcome to the Mathuku Family community platform.</p>
-      <nav>
-        <button onclick="openSection('membersSection')">Family Members</button>
-        <button onclick="openSection('communicationSection')">Communication</button>
-        <button onclick="openSection('gallerySection')">Gallery</button>
-        <button onclick="openSection('eventsSection')">Calendar Events</button>
-        <button onclick="openSection('announcementsSection')">Announcements</button>
-        <button onclick="openSection('contributionsSection')">Contributions</button>
-      </nav>
-    </section>
+<div id="appArea" class="hidden">
+<section class="panel">
+<h2>Family Dashboard</h2><p>Welcome to the Mathuku Family community platform.</p>
+<p id="roleLabel" class="badge">Approved family member</p>
+<div class="dashboard">
+<div class="item"><strong>Family unity</strong><p class="small">United in love, strengthened by faith.</p></div>
+<div class="item"><strong>Stay connected</strong><p class="small">Share family news, events and messages.</p></div>
+</div>
+<nav>
+<button data-section="membersSection">Family Members</button>
+<button data-section="communicationSection">Communication</button>
+<button data-section="gallerySection">Gallery</button>
+<button data-section="eventsSection">Calendar & Events</button>
+<button data-section="announcementsSection">Announcements</button>
+<button data-section="contributionsSection">Contributions</button>
+<button data-section="electionsSection">Leadership Elections</button>
+<button data-section="adminSection" class="admin-only hidden">Admin Panel</button>
+</nav>
+</section>
 
-    <section id="membersSection" class="section active">
-      <h2>Family Members</h2>
-      <p class="small">Add a family member or use Edit to correct details without deleting the record.</p>
-      <form id="memberForm">
-        <input id="memberName" placeholder="Full name" required>
-        <input id="memberPhone" type="tel" placeholder="Phone number">
-        <input id="memberRelation" placeholder="Relationship (e.g. Son, Daughter, Cousin)">
-        <input id="memberHousehold" placeholder="Parent / Household (optional)">
-        <button type="submit" id="memberSaveButton">Add Family Member</button>
-        <button type="button" class="secondary hidden" id="memberCancelButton" onclick="cancelMemberEdit()">Cancel Edit</button>
-      </form>
-      <div id="membersList"></div>
-    </section>
+<section id="membersSection" class="section active">
+<h2>Family Members</h2><p class="small">Member directory management is reserved for the administrator.</p>
+<form id="memberForm" class="admin-only hidden">
+<input id="memberName" placeholder="Full name" required><input id="memberPhone" type="tel" placeholder="Phone number">
+<input id="memberRelation" placeholder="Relationship"><input id="memberHousehold" placeholder="Parent / Household">
+<button type="submit" id="memberSaveButton">Add Family Member</button><button type="button" class="secondary hidden" id="memberCancelButton">Cancel Edit</button>
+</form><div id="membersList"></div>
+</section>
 
-    <section id="communicationSection" class="section">
-      <h2>Family Communication</h2>
-      <div class="item">
-        <h3>Mathuku Family WhatsApp Group</h3>
-        <p>Join the official family WhatsApp group to share updates, communicate and stay connected.</p>
-        <a class="btn" href="https://chat.whatsapp.com/ERbZNaRpjWMIFHjfvWgxSa?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a>
-      </div>
-      <div class="item">
-        <h3>Stay United</h3>
-        <p>Let us communicate with love, respect and understanding as one family.</p>
-      </div>
-    </section>
+<section id="communicationSection" class="section">
+<h2>Family Communication</h2>
+<div class="item"><h3>Mathuku Family WhatsApp Group</h3><p>Join the official family group to share updates and stay connected.</p>
+<a class="btn" href="https://chat.whatsapp.com/ERbZNaRpjWMIFHjfvWgxSa?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a></div>
+<h3>Family Chat</h3><p class="small">Messages are stored in Firestore. Offline writes are queued by Firebase and sync when the connection returns, when browser storage is available.</p>
+<div id="chatList" class="item" style="max-height:340px;overflow:auto">Loading messages…</div>
+<form id="chatForm"><textarea id="chatMessage" maxlength="2000" placeholder="Write a family message…" required></textarea><button type="submit">Send Message</button></form>
+</section>
 
-    <section id="gallerySection" class="section">
-      <h2>Family Gallery</h2>
-      <p class="small">Share family photos. Images are stored in the connected Firebase Storage.</p>
-      <input id="galleryFile" type="file" accept="image/*">
-      <input id="galleryCaption" placeholder="Photo caption (optional)">
-      <button onclick="uploadPhoto()">Upload Photo</button>
-      <div id="galleryList" class="gallery-grid"></div>
-    </section>
+<section id="gallerySection" class="section">
+<h2>Family Gallery</h2><p class="small">Approved members can view and upload family photos.</p>
+<input id="galleryFile" type="file" accept="image/*"><input id="galleryCaption" maxlength="160" placeholder="Photo caption (optional)">
+<button id="uploadPhotoButton">Upload Photo</button><div id="galleryList" class="grid gallery-grid"></div>
+</section>
 
-    <section id="eventsSection" class="section">
-      <h2>Family Calendar & Events</h2>
-      <form id="eventForm">
-        <input id="eventTitle" placeholder="Event title" required>
-        <input id="eventDate" type="date" required>
-        <input id="eventLocation" placeholder="Location">
-        <textarea id="eventDetails" placeholder="Event details"></textarea>
-        <button type="submit">Add Calendar Event</button>
-      </form>
-      <div id="eventsList"></div>
-    </section>
+<section id="eventsSection" class="section">
+<h2>Family Calendar & Events</h2>
+<form id="eventForm" class="admin-only hidden">
+<input id="eventTitle" placeholder="Event title" required><select id="eventType">
+<option>Family meeting</option><option>Birthday</option><option>Wedding</option><option>Dowry / traditional ceremony</option><option>Funeral / memorial</option><option>Graduation</option><option>Family gathering</option><option>Other</option></select>
+<input id="eventDate" type="date" required><input id="eventLocation" placeholder="Location"><textarea id="eventDetails" placeholder="Event details"></textarea><button type="submit">Add Calendar Event</button>
+</form><div id="eventsList"></div>
+</section>
 
-    <section id="announcementsSection" class="section">
-      <h2>Family Announcements</h2>
-      <form id="announcementForm">
-        <input id="announcementTitle" placeholder="Announcement title" required>
-        <textarea id="announcementDetails" placeholder="Write announcement details" required></textarea>
-        <button type="submit">Post Announcement</button>
-      </form>
-      <div id="announcementsList"></div>
-    </section>
+<section id="announcementsSection" class="section">
+<h2>Family Announcements</h2>
+<form id="announcementForm" class="admin-only hidden"><input id="announcementTitle" placeholder="Announcement title" required>
+<textarea id="announcementDetails" placeholder="Write announcement details" required></textarea><button type="submit">Post Announcement</button></form>
+<div id="announcementsList"></div>
+</section>
 
-    <section id="contributionsSection" class="section">
-      <h2>Family Contributions</h2>
-      <div class="item">
-        <h3>Temporary M-Pesa Till Number</h3>
-        <p style="font-size:25px;color:#f0d58c;font-weight:bold">3188406</p>
-        <button onclick="copyTill()">Copy Till Number</button>
-        <p class="small">Please confirm the purpose and amount with the family organisers before sending. This app does not automatically verify M-Pesa payments.</p>
-      </div>
-      <form id="contributionForm">
-        <input id="contributionName" placeholder="Contributor / family name" required>
-        <input id="contributionPurpose" placeholder="Contribution purpose" required>
-        <input id="contributionPledged" type="number" min="0" step="1" placeholder="Amount pledged (KSh)" required>
-        <input id="contributionPaid" type="number" min="0" step="1" placeholder="Amount paid (KSh)" required>
-        <button type="submit">Record Contribution</button>
-      </form>
-      <div id="contributionSummary" class="item"></div>
-      <div id="contributionsList"></div>
-    </section>
-  </div>
+<section id="contributionsSection" class="section">
+<h2>Family Contributions</h2><div class="item"><h3>Temporary M-Pesa Till Number</h3><p style="font-size:27px;color:var(--gold2);font-weight:bold">3188406</p>
+<button id="copyTillButton">Copy Till Number</button><p class="small">Confirm the purpose and amount with family organisers. Payments are not automatically verified by this app.</p></div>
+<form id="contributionForm" class="admin-only hidden"><input id="contributionName" placeholder="Contributor / family name" required>
+<input id="contributionPurpose" placeholder="Contribution purpose" required><input id="contributionPledged" type="number" min="0" step="1" placeholder="Amount pledged (KSh)" required>
+<input id="contributionPaid" type="number" min="0" step="1" placeholder="Amount paid (KSh)" required><button type="submit">Record Contribution</button></form>
+<div id="contributionSummary" class="item"></div><div id="contributionsList"></div>
+</section>
+
+<section id="electionsSection" class="section">
+<h2>Leadership Committee Elections</h2><p class="small">The administrator creates an election and publishes candidate names. Approved members can cast one vote per election. Votes are recorded under a unique member-and-election document.</p>
+<form id="electionForm" class="admin-only hidden"><input id="electionTitle" placeholder="Election title (e.g. 2027 Family Committee)" required>
+<textarea id="electionCandidates" placeholder="Enter one candidate per line" required></textarea><input id="electionDeadline" type="date"><button type="submit">Create Election</button></form>
+<div id="electionsList"></div>
+</section>
+
+<section id="adminSection" class="section">
+<h2>Administrator Panel</h2><p class="small">Review membership requests and manage family access. Keep this account secure.</p>
+<h3>Pending access requests</h3><div id="requestsList"></div>
+<h3>Approved app members</h3><div id="approvedList"></div>
+</section>
+</div>
 </main>
 <footer>Mathuku Family • United in Love, Strengthened by Faith</footer>
 
 <script type="module">
-import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
-import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
-import { getFirestore, collection, addDoc, getDocs, doc, updateDoc, deleteDoc, serverTimestamp, query, orderBy } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
-import { getStorage, ref, uploadBytes, getDownloadURL, deleteObject } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-storage.js";
+import {initializeApp} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
+import {getFirestore,collection,addDoc,getDocs,getDoc,doc,setDoc,updateDoc,deleteDoc,serverTimestamp,query,orderBy,onSnapshot,enableIndexedDbPersistence} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
+import {getStorage,ref,uploadBytes,getDownloadURL,deleteObject} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-storage.js";
 
-const firebaseConfig = {
-  apiKey: "AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",
-  authDomain: "mathuku-family-2610.firebaseapp.com",
-  projectId: "mathuku-family-2610",
-  storageBucket: "mathuku-family-2610.firebasestorage.app",
-  messagingSenderId: "375784553294",
-  appId: "1:375784553294:web:a5afdbc3e606c5bc7c7c1f",
-  measurementId: "G-YYKPBKDBDP"
-};
-
-const app = initializeApp(firebaseConfig);
-const auth = getAuth(app);
-const db = getFirestore(app);
-const storage = getStorage(app);
-const provider = new GoogleAuthProvider();
-let currentUser = null;
-let editingMemberId = null;
-
-const $ = id => document.getElementById(id);
-const safe = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
-const showStatus = message => $("status").textContent = message;
-const requireUser = () => {
-  if (!currentUser) { alert("Please sign in first."); return false; }
-  return true;
-};
-
-window.signIn = async () => {
-  try { await signInWithPopup(auth, provider); }
-  catch (e) { showStatus("Sign-in error: " + e.message); }
-};
-window.signOutUser = async () => {
-  try { await signOut(auth); }
-  catch (e) { showStatus("Sign-out error: " + e.message); }
-};
-
-onAuthStateChanged(auth, async user => {
-  currentUser = user;
-  $("appArea").classList.toggle("hidden", !user);
-  $("loginButton").classList.toggle("hidden", !!user);
-  $("logoutButton").classList.toggle("hidden", !user);
-  $("signedInAs").textContent = user ? "Signed in as: " + user.email : "";
-  showStatus(user ? "You are signed in." : "Please sign in to continue.");
-  if (user) await refreshAll();
-});
-
-window.openSection = id => {
-  document.querySelectorAll(".section").forEach(section => section.classList.remove("active"));
-  const target = $(id);
-  if (target) target.classList.add("active");
-  if (id === "membersSection") loadMembers();
-  if (id === "gallerySection") loadGallery();
-  if (id === "eventsSection") loadEvents();
-  if (id === "announcementsSection") loadAnnouncements();
-  if (id === "contributionsSection") loadContributions();
-};
-
-async function refreshAll() {
-  await Promise.all([loadMembers(), loadGallery(), loadEvents(), loadAnnouncements(), loadContributions()]);
+const firebaseConfig={apiKey:"AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",authDomain:"mathuku-family-2610.firebaseapp.com",projectId:"mathuku-family-2610",storageBucket:"mathuku-family-2610.firebasestorage.app",messagingSenderId:"375784553294",appId:"1:375784553294:web:a5afdbc3e606c5bc7c7c1f",measurementId:"G-YYKPBKDBDP"};
+const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),storage=getStorage(app),provider=new GoogleAuthProvider();
+const ADMIN_EMAIL="xtremtech1@gmail.com";
+let currentUser=null,isAdmin=false,isApproved=false,editingMemberId=null,chatUnsubscribe=null;
+const $=id=>document.getElementById(id), esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const emailOf=u=>(u?.email||"").toLowerCase();
+const status=m=>{$("status").textContent=m};
+const requireApproved=()=>{if(!currentUser||(!isAdmin&&!isApproved)){alert("Approved family access is required.");return false}return true};
+const requireAdmin=()=>{if(!isAdmin){alert("Only the family administrator can do this.");return false}return true};
+const col=name=>collection(db,name), refDoc=(name,id)=>doc(db,name,id);
+async function rows(name){const s=await getDocs(col(name));return s.docs.map(d=>({id:d.id,...d.data()}))}
+function showApp(){
+ $("appArea").classList.toggle("hidden",!isApproved&&!isAdmin);
+ $("accessPanel").classList.toggle("hidden",!currentUser||isApproved||isAdmin);
+ $("loginButton").classList.toggle("hidden",!!currentUser);$("logoutButton").classList.toggle("hidden",!currentUser);
+ $("signedInAs").textContent=currentUser?"Signed in as: "+currentUser.email:"";
+ $("roleLabel").textContent=isAdmin?"Administrator": "Approved family member";
+ document.querySelectorAll(".admin-only").forEach(el=>el.classList.toggle("hidden",!isAdmin));
 }
-
-async function readCollection(name) {
-  const snap = await getDocs(collection(db, name));
-  return snap.docs.map(d => ({id:d.id, ...d.data()}));
+async function refreshAuth(user){
+ currentUser=user;isAdmin=!!user&&emailOf(user)===ADMIN_EMAIL;isApproved=false;
+ if(user&&!isAdmin){
+   try{const m=await getDoc(refDoc("memberships",user.uid));isApproved=m.exists()&&m.data().status==="approved"}
+   catch(e){status("Could not check membership: "+e.message)}
+ }
+ showApp();
+ if(!user){status("Please sign in to continue.");$("accessMessage").textContent="Sign in to request family access.";stopChat();return}
+ if(isAdmin||isApproved){status(isAdmin?"Administrator access granted.":"Family access approved.");await refreshAll();startChat()}
+ else{$("accessMessage").textContent="Your account is signed in, but family access has not yet been approved. Send an access request to the family administrator.";status("Membership approval required.");stopChat()}
 }
-function recordActions(collectionName, item, reloadName) {
-  return `<div class="actions"><button class="secondary" onclick="editRecord('${collectionName}','${item.id}')">Edit</button><button class="danger" onclick="removeRecord('${collectionName}','${item.id}')">Delete</button></div>`;
-}
-window.removeRecord = async (collectionName, id) => {
-  if (!requireUser()) return;
-  if (!confirm("Are you sure you want to delete this record? This cannot be undone.")) return;
-  try {
-    await deleteDoc(doc(db, collectionName, id));
-    await refreshAll();
-    alert("Record deleted.");
-  } catch(e) { alert("Could not delete record: " + e.message); }
+window.addEventListener("unhandledrejection",e=>{console.error(e.reason);status("An operation failed. Please check your connection and Firebase rules.")});
+$("loginButton").onclick=async()=>{try{await signInWithPopup(auth,provider)}catch(e){status("Sign-in error: "+e.message)}};
+async function logout(){try{await signOut(auth)}catch(e){status("Sign-out error: "+e.message)}}
+$("logoutButton").onclick=logout;$("accessLogoutButton").onclick=logout;
+$("requestAccessButton").onclick=async()=>{
+ if(!currentUser)return;
+ try{
+  const r=refDoc("accessRequests",currentUser.uid),existing=await getDoc(r);
+  if(existing.exists()&&existing.data().status==="pending"){alert("Your request is already waiting for approval.");return}
+  await setDoc(r,{uid:currentUser.uid,email:currentUser.email||"",displayName:currentUser.displayName||"",photoURL:currentUser.photoURL||"",status:"pending",requestedAt:serverTimestamp()});
+  $("accessMessage").textContent="Your request has been sent. Please wait for administrator approval.";alert("Access request submitted.");
+ }catch(e){alert("Could not submit request: "+e.message)}
 };
+onAuthStateChanged(auth,refreshAuth);
+try{await enableIndexedDbPersistence(db)}catch(e){console.info("Firestore offline persistence unavailable:",e.code||e.message)}
 
-$("memberForm").addEventListener("submit", async e => {
-  e.preventDefault(); if (!requireUser()) return;
-  const data = {
-    name:$("memberName").value.trim(),
-    phone:$("memberPhone").value.trim(),
-    relation:$("memberRelation").value.trim(),
-    parentId:$("memberHousehold").value.trim(),
-    registeredBy:currentUser.email,
-    updatedAt:serverTimestamp()
-  };
-  if (!data.name) return alert("Please enter the member's name.");
-  try {
-    if (editingMemberId) {
-      await updateDoc(doc(db,"familyMembers",editingMemberId), data);
-      alert("Family member details updated.");
-    } else {
-      data.createdAt = serverTimestamp();
-      data.addedBy = currentUser.email;
-      await addDoc(collection(db,"familyMembers"), data);
-      alert("Family member added.");
-    }
-    cancelMemberEdit();
-    await loadMembers();
-  } catch(err) { alert("Could not save family member: " + err.message); }
-});
+document.querySelectorAll("[data-section]").forEach(b=>b.onclick=()=>openSection(b.dataset.section));
+window.openSection=id=>{document.querySelectorAll(".section").forEach(s=>s.classList.remove("active"));$(id)?.classList.add("active");if(id==="adminSection")loadAdmin();if(id==="membersSection")loadMembers();if(id==="gallerySection")loadGallery();if(id==="eventsSection")loadEvents();if(id==="announcementsSection")loadAnnouncements();if(id==="contributionsSection")loadContributions();if(id==="electionsSection")loadElections()};
+async function refreshAll(){await Promise.allSettled([loadMembers(),loadGallery(),loadEvents(),loadAnnouncements(),loadContributions(),loadElections(),...(isAdmin?[loadAdmin()]:[])]);}
 
-window.startMemberEditById = async id => {
-  if (!requireUser()) return;
-  try {
-    const items = await readCollection("familyMembers");
-    const member = items.find(item => item.id === id);
-    if (!member) return alert("Family member not found.");
-    editingMemberId = member.id;
-    $("memberName").value = member.name || "";
-    $("memberPhone").value = member.phone || "";
-    $("memberRelation").value = member.relation || "";
-    $("memberHousehold").value = member.parentId || member.household || "";
-    $("memberSaveButton").textContent = "Save Member Changes";
-    $("memberCancelButton").classList.remove("hidden");
-    $("memberName").focus();
-  } catch (e) { alert("Could not open member details: " + e.message); }
-};
-window.cancelMemberEdit = () => {
-  editingMemberId = null;
-  $("memberForm").reset();
-  $("memberSaveButton").textContent = "Add Family Member";
-  $("memberCancelButton").classList.add("hidden");
-};
-async function loadMembers() {
-  if (!currentUser) return;
-  try {
-    const items = await readCollection("familyMembers");
-    $("membersList").innerHTML = items.length ? items.map(m => `<div class="item"><strong>${safe(m.name || "Unnamed member")}</strong><p>Phone: ${safe(m.phone || "Not provided")}</p><p>Relationship: ${safe(m.relation || "Not provided")}</p><p>Household: ${safe(m.parentId || m.household || "Not provided")}</p><div class="actions"><button class="secondary" onclick="startMemberEditById('${m.id}')">Edit Details</button><button class="danger" onclick="removeRecord('familyMembers','${m.id}')">Delete</button></div></div>`).join("") : "<p>No family members added yet.</p>";
-  } catch(e) { $("membersList").textContent = "Could not load members: " + e.message; }
+async function loadMembers(){
+ if(!requireApproved())return;
+ try{const a=await rows("familyMembers");$("membersList").innerHTML=a.length?a.map(m=>`<div class="item"><strong>${esc(m.name||"Unnamed member")}</strong><p>Phone: ${esc(m.phone||"Not provided")}</p><p>Relationship: ${esc(m.relation||"Not provided")}</p><p>Household: ${esc(m.parentId||m.household||"Not provided")}</p>${isAdmin?`<button class="secondary" data-edit-member="${esc(m.id)}">Edit</button><button class="danger" data-delete-member="${esc(m.id)}">Delete</button>`:""}</div>`).join(""):"<p>No family members added yet.</p>";
+ $("membersList").querySelectorAll("[data-edit-member]").forEach(b=>b.onclick=()=>editMember(b.dataset.editMember));$("membersList").querySelectorAll("[data-delete-member]").forEach(b=>b.onclick=()=>deleteMember(b.dataset.deleteMember));
+ }catch(e){$("membersList").textContent="Could not load members: "+e.message}
 }
+$("memberForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const d={name:$("memberName").value.trim(),phone:$("memberPhone").value.trim(),relation:$("memberRelation").value.trim(),parentId:$("memberHousehold").value.trim(),updatedAt:serverTimestamp()};
+ try{if(editingMemberId)await updateDoc(refDoc("familyMembers",editingMemberId),d);else await addDoc(col("familyMembers"),{...d,createdAt:serverTimestamp(),addedBy:currentUser.email});cancelMemberEdit();await loadMembers()}catch(x){alert("Save failed: "+x.message)}};
+async function editMember(id){const a=await rows("familyMembers"),m=a.find(x=>x.id===id);if(!m)return;editingMemberId=id;$("memberName").value=m.name||"";$("memberPhone").value=m.phone||"";$("memberRelation").value=m.relation||"";$("memberHousehold").value=m.parentId||"";$("memberSaveButton").textContent="Save Changes";$("memberCancelButton").classList.remove("hidden")}
+function cancelMemberEdit(){editingMemberId=null;$("memberForm").reset();$("memberSaveButton").textContent="Add Family Member";$("memberCancelButton").classList.add("hidden")}
+$("memberCancelButton").onclick=cancelMemberEdit;
+async function deleteMember(id){if(!requireAdmin()||!confirm("Delete this family directory record?"))return;try{await deleteDoc(refDoc("familyMembers",id));loadMembers()}catch(e){alert(e.message)}}
 
-window.uploadPhoto = async () => {
-  if (!requireUser()) return;
-  const file = $("galleryFile").files[0];
-  if (!file) return alert("Choose a photo first.");
-  if (!file.type.startsWith("image/")) return alert("Please select an image.");
-  if (file.size > 5 * 1024 * 1024) return alert("Please choose an image smaller than 5 MB.");
-  try {
-    const path = "familyGallery/" + Date.now() + "_" + file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
-    const storageRef = ref(storage,path);
-    await uploadBytes(storageRef,file);
-    const url = await getDownloadURL(storageRef);
-    await addDoc(collection(db,"familyGallery"), {url,path,caption:$("galleryCaption").value.trim(),uploadedBy:currentUser.email,createdAt:serverTimestamp()});
-    $("galleryFile").value = ""; $("galleryCaption").value = "";
-    await loadGallery(); alert("Photo uploaded.");
-  } catch(e) { alert("Photo upload failed. Check that Firebase Storage is enabled and its rules allow signed-in uploads. Details: " + e.message); }
+async function loadAdmin(){
+ if(!requireAdmin())return;
+ try{
+  const req=await rows("accessRequests");const pending=req.filter(x=>x.status==="pending");
+  $("requestsList").innerHTML=pending.length?pending.map(r=>`<div class="item"><strong>${esc(r.displayName||r.email)}</strong><p>${esc(r.email)}</p><span class="badge">Pending</span><div class="actions"><button data-approve="${esc(r.uid)}">Approve</button><button class="danger" data-reject="${esc(r.uid)}">Reject</button></div></div>`).join(""):"<p>No pending requests.</p>";
+  $("requestsList").querySelectorAll("[data-approve]").forEach(b=>b.onclick=()=>approveMember(b.dataset.approve));
+  $("requestsList").querySelectorAll("[data-reject]").forEach(b=>b.onclick=()=>rejectMember(b.dataset.reject));
+  const mem=await rows("memberships");$("approvedList").innerHTML=mem.length?mem.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||m.uid)}</strong><p>${esc(m.email||"")}</p><span class="badge">${esc(m.status||"unknown")}</span>${m.uid!==currentUser.uid?`<button class="danger" data-revoke="${esc(m.uid)}">Revoke access</button>`:""}</div>`).join(""):"<p>No app members approved yet.</p>";
+  $("approvedList").querySelectorAll("[data-revoke]").forEach(b=>b.onclick=()=>revokeMember(b.dataset.revoke));
+ }catch(e){$("requestsList").textContent="Could not load requests: "+e.message}
+}
+async function approveMember(uid){
+ if(!requireAdmin())return;try{const r=await getDoc(refDoc("accessRequests",uid));if(!r.exists())throw Error("Request not found");const d=r.data();
+ await setDoc(refDoc("memberships",uid),{uid,email:d.email||"",displayName:d.displayName||"",status:"approved",approvedBy:currentUser.email,approvedAt:serverTimestamp()});
+ await updateDoc(refDoc("accessRequests",uid),{status:"approved",reviewedAt:serverTimestamp(),reviewedBy:currentUser.email});await loadAdmin();alert("Member approved.")}catch(e){alert("Approval failed: "+e.message)}
+}
+async function rejectMember(uid){if(!requireAdmin())return;try{await updateDoc(refDoc("accessRequests",uid),{status:"rejected",reviewedAt:serverTimestamp(),reviewedBy:currentUser.email});await loadAdmin()}catch(e){alert(e.message)}}
+async function revokeMember(uid){if(!requireAdmin()||!confirm("Revoke this member's app access?"))return;try{await updateDoc(refDoc("memberships",uid),{status:"revoked",revokedAt:serverTimestamp()});await loadAdmin()}catch(e){alert(e.message)}}
+
+function startChat(){
+ stopChat();if(!currentUser||(!isAdmin&&!isApproved))return;
+ chatUnsubscribe=onSnapshot(query(col("familyChat"),orderBy("createdAt","asc")),snap=>{
+  const a=snap.docs.slice(-100).map(d=>({id:d.id,...d.data()}));
+  $("chatList").innerHTML=a.length?a.map(m=>`<div class="item"><strong>${esc(m.displayName||m.email||"Family member")}</strong><p>${esc(m.message)}</p><p class="small">${m.createdAt?.toDate?m.createdAt.toDate().toLocaleString():"Sending…"}</p></div>`).join(""):"No messages yet. Start the family conversation.";
+  $("chatList").scrollTop=$("chatList").scrollHeight;
+ },e=>{$("chatList").textContent="Chat unavailable: "+e.message});
+}
+function stopChat(){if(chatUnsubscribe){chatUnsubscribe();chatUnsubscribe=null}}
+$("chatForm").onsubmit=async e=>{e.preventDefault();if(!requireApproved())return;const message=$("chatMessage").value.trim();if(!message)return;try{await addDoc(col("familyChat"),{uid:currentUser.uid,email:currentUser.email||"",displayName:currentUser.displayName||currentUser.email||"Family member",message,createdAt:serverTimestamp()});$("chatMessage").value=""}catch(x){alert("Message could not be queued: "+x.message)}};
+
+$("uploadPhotoButton").onclick=async()=>{
+ if(!requireApproved())return;const f=$("galleryFile").files[0];if(!f)return alert("Choose a photo first.");if(!f.type.startsWith("image/")||f.size>5*1024*1024)return alert("Choose an image smaller than 5 MB.");
+ try{const path=`familyGallery/${currentUser.uid}/${Date.now()}_${f.name.replace(/[^a-zA-Z0-9._-]/g,"_")}`,r=ref(storage,path);await uploadBytes(r,f);const url=await getDownloadURL(r);await addDoc(col("familyGallery"),{url,path,caption:$("galleryCaption").value.trim(),uid:currentUser.uid,uploadedBy:currentUser.email||"",createdAt:serverTimestamp()});$("galleryFile").value="";$("galleryCaption").value="";await loadGallery();alert("Photo uploaded.")}catch(e){alert("Upload failed: "+e.message)}
 };
-async function loadGallery() {
-  if (!currentUser) return;
-  try {
-    const items = await readCollection("familyGallery");
-    $("galleryList").innerHTML = items.length ? items.map(g => `<div class="item"><img src="${safe(g.url)}" alt="Family photo"><p>${safe(g.caption || "Family moment")}</p><button class="danger" onclick="removePhoto('${g.id}','${safe(g.path || "")}')">Delete Photo</button></div>`).join("") : "<p>No photos uploaded yet.</p>";
-  } catch(e) { $("galleryList").textContent = "Could not load gallery: " + e.message; }
-}
-window.removePhoto = async (id,path) => {
-  if (!requireUser() || !confirm("Delete this photo?")) return;
-  try {
-    if (path) { try { await deleteObject(ref(storage,path)); } catch(storageError) { console.warn(storageError); } }
-    await deleteDoc(doc(db,"familyGallery",id));
-    await loadGallery();
-  } catch(e) { alert("Could not delete photo: " + e.message); }
-};
+async function loadGallery(){if(!requireApproved())return;try{const a=await rows("familyGallery");$("galleryList").innerHTML=a.length?a.map(g=>`<div class="item"><img src="${esc(g.url)}" alt="Family photo"><p>${esc(g.caption||"Family moment")}</p>${isAdmin||g.uid===currentUser.uid?`<button class="danger" data-photo-delete="${esc(g.id)}">Delete</button>`:""}</div>`).join(""):"<p>No photos uploaded yet.</p>";$("galleryList").querySelectorAll("[data-photo-delete]").forEach(b=>b.onclick=()=>removePhoto(b.dataset.photoDelete))}catch(e){$("galleryList").textContent="Gallery error: "+e.message}}
+async function removePhoto(id){if(!requireApproved()||!confirm("Delete this photo?"))return;try{const g=(await rows("familyGallery")).find(x=>x.id===id);if(!g)return;if(!isAdmin&&g.uid!==currentUser.uid)throw Error("You can delete only your own uploads.");if(g.path)await deleteObject(ref(storage,g.path));await deleteDoc(refDoc("familyGallery",id));await loadGallery()}catch(e){alert("Delete failed: "+e.message)}}
 
-$("eventForm").addEventListener("submit", async e => {
-  e.preventDefault(); if (!requireUser()) return;
-  try {
-    await addDoc(collection(db,"familyEvents"), {
-      title:$("eventTitle").value.trim(), date:$("eventDate").value,
-      location:$("eventLocation").value.trim(), details:$("eventDetails").value.trim(),
-      createdBy:currentUser.email, createdAt:serverTimestamp()
-    });
-    $("eventForm").reset(); await loadEvents(); alert("Event added.");
-  } catch(err) { alert("Could not add event: " + err.message); }
-});
-async function loadEvents() {
-  if (!currentUser) return;
-  try {
-    const items = await readCollection("familyEvents");
-    items.sort((a,b) => String(a.date || "").localeCompare(String(b.date || "")));
-    $("eventsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.title)}</strong><p>Date: ${safe(x.date || "Not set")}</p><p>Location: ${safe(x.location || "Not set")}</p><p>${safe(x.details || "")}</p>${recordActions("familyEvents",x)}</div>`).join("") : "<p>No calendar events yet.</p>";
-  } catch(e) { $("eventsList").textContent = "Could not load events: " + e.message; }
-}
+$("eventForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("familyEvents"),{title:$("eventTitle").value.trim(),type:$("eventType").value,date:$("eventDate").value,location:$("eventLocation").value.trim(),details:$("eventDetails").value.trim(),createdBy:currentUser.email,createdAt:serverTimestamp()});$("eventForm").reset();loadEvents()}catch(x){alert(x.message)}};
+async function loadEvents(){if(!requireApproved())return;try{const a=await rows("familyEvents");a.sort((x,y)=>String(x.date||"").localeCompare(String(y.date||"")));$("eventsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.title)}</strong> <span class="badge">${esc(x.type||"Event")}</span><p>Date: ${esc(x.date||"Not set")}</p><p>Location: ${esc(x.location||"Not set")}</p><p>${esc(x.details||"")}</p>${isAdmin?`<button class="danger" data-event-delete="${esc(x.id)}">Delete</button>`:""}</div>`).join(""):"<p>No events yet.</p>";$("eventsList").querySelectorAll("[data-event-delete]").forEach(b=>b.onclick=async()=>{if(confirm("Delete event?")){await deleteDoc(refDoc("familyEvents",b.dataset.eventDelete));loadEvents()}})}catch(e){$("eventsList").textContent=e.message}}
 
-$("announcementForm").addEventListener("submit", async e => {
-  e.preventDefault(); if (!requireUser()) return;
-  try {
-    await addDoc(collection(db,"familyAnnouncements"), {
-      title:$("announcementTitle").value.trim(), details:$("announcementDetails").value.trim(),
-      createdBy:currentUser.email, createdAt:serverTimestamp()
-    });
-    $("announcementForm").reset(); await loadAnnouncements(); alert("Announcement posted.");
-  } catch(err) { alert("Could not post announcement: " + err.message); }
-});
-async function loadAnnouncements() {
-  if (!currentUser) return;
-  try {
-    const items = await readCollection("familyAnnouncements");
-    items.sort((a,b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
-    $("announcementsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.title)}</strong><p>${safe(x.details)}</p><p class="small">Posted by ${safe(x.createdBy || "Family member")}</p>${recordActions("familyAnnouncements",x)}</div>`).join("") : "<p>No announcements yet.</p>";
-  } catch(e) { $("announcementsList").textContent = "Could not load announcements: " + e.message; }
-}
+$("announcementForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;try{await addDoc(col("familyAnnouncements"),{title:$("announcementTitle").value.trim(),details:$("announcementDetails").value.trim(),createdBy:currentUser.email,createdAt:serverTimestamp()});$("announcementForm").reset();loadAnnouncements()}catch(x){alert(x.message)}};
+async function loadAnnouncements(){if(!requireApproved())return;try{const a=await rows("familyAnnouncements");a.sort((x,y)=>(y.createdAt?.seconds||0)-(x.createdAt?.seconds||0));$("announcementsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.title)}</strong><p>${esc(x.details)}</p><p class="small">Posted by ${esc(x.createdBy||"Family administrator")}</p>${isAdmin?`<button class="danger" data-ann-delete="${esc(x.id)}">Delete</button>`:""}</div>`).join(""):"<p>No announcements yet.</p>";$("announcementsList").querySelectorAll("[data-ann-delete]").forEach(b=>b.onclick=async()=>{if(confirm("Delete announcement?")){await deleteDoc(refDoc("familyAnnouncements",b.dataset.annDelete));loadAnnouncements()}})}catch(e){$("announcementsList").textContent=e.message}}
 
-$("contributionForm").addEventListener("submit", async e => {
-  e.preventDefault(); if (!requireUser()) return;
-  const pledged = Number($("contributionPledged").value), paid = Number($("contributionPaid").value);
-  if (pledged < 0 || paid < 0 || paid > pledged) return alert("Amounts must be zero or more, and paid cannot exceed pledged.");
-  try {
-    await addDoc(collection(db,"familyContributions"), {
-      name:$("contributionName").value.trim(), purpose:$("contributionPurpose").value.trim(),
-      pledged, paid, balance:pledged-paid, recordedBy:currentUser.email, createdAt:serverTimestamp()
-    });
-    $("contributionForm").reset(); await loadContributions(); alert("Contribution recorded.");
-  } catch(err) { alert("Could not record contribution: " + err.message); }
-});
-async function loadContributions() {
-  if (!currentUser) return;
-  try {
-    const items = await readCollection("familyContributions");
-    const pledged = items.reduce((s,x)=>s+Number(x.pledged||0),0);
-    const paid = items.reduce((s,x)=>s+Number(x.paid||0),0);
-    $("contributionSummary").innerHTML = `<strong>Contribution Summary</strong><p>Total pledged: KSh ${pledged.toLocaleString()}</p><p>Total paid: KSh ${paid.toLocaleString()}</p><p>Outstanding: KSh ${(pledged-paid).toLocaleString()}</p>`;
-    $("contributionsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.name)}</strong><p>Purpose: ${safe(x.purpose)}</p><p>Pledged: KSh ${Number(x.pledged||0).toLocaleString()}</p><p>Paid: KSh ${Number(x.paid||0).toLocaleString()}</p><p>Balance: KSh ${Number(x.balance ?? (Number(x.pledged||0)-Number(x.paid||0))).toLocaleString()}</p>${recordActions("familyContributions",x)}</div>`).join("") : "<p>No contributions recorded yet.</p>";
-  } catch(e) { $("contributionsList").textContent = "Could not load contributions: " + e.message; }
-}
+$("contributionForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const pledged=Number($("contributionPledged").value),paid=Number($("contributionPaid").value);if(!Number.isFinite(pledged)||!Number.isFinite(paid)||pledged<0||paid<0||paid>pledged)return alert("Enter valid amounts; paid cannot exceed pledged.");try{await addDoc(col("familyContributions"),{name:$("contributionName").value.trim(),purpose:$("contributionPurpose").value.trim(),pledged,paid,balance:pledged-paid,recordedBy:currentUser.email,createdAt:serverTimestamp()});$("contributionForm").reset();loadContributions()}catch(x){alert(x.message)}};
+async function loadContributions(){if(!requireApproved())return;try{const a=await rows("familyContributions"),p=a.reduce((s,x)=>s+Number(x.pledged||0),0),d=a.reduce((s,x)=>s+Number(x.paid||0),0);$("contributionSummary").innerHTML=`<strong>Contribution Summary</strong><p>Total pledged: KSh ${p.toLocaleString()}</p><p>Total paid: KSh ${d.toLocaleString()}</p><p>Outstanding: KSh ${(p-d).toLocaleString()}</p>`;$("contributionsList").innerHTML=a.length?a.map(x=>`<div class="item"><strong>${esc(x.name)}</strong><p>Purpose: ${esc(x.purpose)}</p><p>Pledged: KSh ${Number(x.pledged||0).toLocaleString()} · Paid: KSh ${Number(x.paid||0).toLocaleString()} · Balance: KSh ${Number(x.balance??(x.pledged-x.paid)).toLocaleString()}</p></div>`).join(""):"<p>No contributions recorded yet.</p>"}catch(e){$("contributionsList").textContent=e.message}}
 
-window.editRecord = async (collectionName,id) => {
-  if (!requireUser()) return;
-  try {
-    const items = await readCollection(collectionName);
-    const item = items.find(x => x.id === id);
-    if (!item) return alert("Record not found.");
-    if (collectionName === "familyEvents") {
-      const title = prompt("Event title:",item.title || ""); if (title === null) return;
-      const date = prompt("Event date (YYYY-MM-DD):",item.date || ""); if (date === null) return;
-      const location = prompt("Event location:",item.location || ""); if (location === null) return;
-      const details = prompt("Event details:",item.details || ""); if (details === null) return;
-      await updateDoc(doc(db,collectionName,id),{title:title.trim(),date:date.trim(),location:location.trim(),details:details.trim(),updatedAt:serverTimestamp()});
-      await loadEvents();
-    } else if (collectionName === "familyAnnouncements") {
-      const title = prompt("Announcement title:",item.title || ""); if (title === null) return;
-      const details = prompt("Announcement details:",item.details || ""); if (details === null) return;
-      await updateDoc(doc(db,collectionName,id),{title:title.trim(),details:details.trim(),updatedAt:serverTimestamp()});
-      await loadAnnouncements();
-    } else if (collectionName === "familyContributions") {
-      const name = prompt("Contributor name:",item.name || ""); if (name === null) return;
-      const purpose = prompt("Contribution purpose:",item.purpose || ""); if (purpose === null) return;
-      const pledgedText = prompt("Amount pledged (KSh):",String(item.pledged ?? 0)); if (pledgedText === null) return;
-      const paidText = prompt("Amount paid (KSh):",String(item.paid ?? 0)); if (paidText === null) return;
-      const pledged = Number(pledgedText), paid = Number(paidText);
-      if (!Number.isFinite(pledged) || !Number.isFinite(paid) || pledged < 0 || paid < 0 || paid > pledged) return alert("Please enter valid amounts. Paid cannot exceed pledged.");
-      await updateDoc(doc(db,collectionName,id),{name:name.trim(),purpose:purpose.trim(),pledged,paid,balance:pledged-paid,updatedAt:serverTimestamp()});
-      await loadContributions();
-    }
-    alert("Record updated successfully.");
-  } catch(e) { alert("Could not update record: " + e.message); }
-};
+$("electionForm").onsubmit=async e=>{e.preventDefault();if(!requireAdmin())return;const candidates=$("electionCandidates").value.split("\n").map(x=>x.trim()).filter(Boolean);if(candidates.length<2)return alert("Enter at least two candidates, one per line.");try{await addDoc(col("familyElections"),{title:$("electionTitle").value.trim(),candidates,deadline:$("electionDeadline").value,status:"open",createdBy:currentUser.email,createdAt:serverTimestamp()});$("electionForm").reset();loadElections()}catch(x){alert("Could not create election: "+x.message)}};
+async function loadElections(){if(!requireApproved())return;try{const es=await rows("familyElections"),vs=await rows("electionVotes");$("electionsList").innerHTML=es.length?es.map(el=>{const mine=vs.find(v=>v.electionId===el.id&&v.uid===currentUser.uid);const counts=(el.candidates||[]).map(c=>({candidate:c,count:vs.filter(v=>v.electionId===el.id&&v.candidate===c).length}));return `<div class="item"><strong>${esc(el.title)}</strong><p class="small">Status: ${esc(el.status||"open")} ${el.deadline?"· Deadline: "+esc(el.deadline):""}</p>${el.status==="open"&&!mine?`<select id="vote-${esc(el.id)}">${(el.candidates||[]).map(c=>`<option value="${esc(c)}">${esc(c)}</option>`).join("")}</select><button data-vote="${esc(el.id)}">Cast Vote</button>`:mine?'<span class="badge">Your vote has been recorded</span>':""}<div>${counts.map(c=>`<p>${esc(c.candidate)} — ${c.count} vote(s)</p>`).join("")}</div>${isAdmin?`<button class="secondary" data-close-election="${esc(el.id)}">${el.status==="open"?"Close election":"Reopen election"}</button>`:""}</div>`}).join(""):"<p>No elections have been created yet.</p>";
+ $("electionsList").querySelectorAll("[data-vote]").forEach(b=>b.onclick=()=>castVote(b.dataset.vote));$("electionsList").querySelectorAll("[data-close-election]").forEach(b=>b.onclick=()=>toggleElection(b.dataset.closeElection,es.find(x=>x.id===b.dataset.closeElection)?.status));
+ }catch(e){$("electionsList").textContent="Election error: "+e.message}}
+async function castVote(id){if(!requireApproved())return;const candidate=$("vote-"+id)?.value;if(!candidate)return;const voteId=id+"_"+currentUser.uid;try{await setDoc(refDoc("electionVotes",voteId),{electionId:id,uid:currentUser.uid,candidate,createdAt:serverTimestamp()},{merge:false});alert("Your vote has been recorded.");loadElections()}catch(e){alert("Vote could not be recorded. You may already have voted, or the election may be closed. "+e.message)}}
+async function toggleElection(id,state){if(!requireAdmin())return;try{await updateDoc(refDoc("familyElections",id),{status:state==="open"?"closed":"open",updatedAt:serverTimestamp()});loadElections()}catch(e){alert(e.message)}}
 
-window.copyTill = async () => {
-  try { await navigator.clipboard.writeText("3188406"); alert("Till number copied: 3188406"); }
-  catch(e) { prompt("Copy this Till number:", "3188406"); }
-};
-
-if ("serviceWorker" in navigator) {
-  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(err => console.log("Service worker:",err)));
-}
+$("copyTillButton").onclick=async()=>{try{await navigator.clipboard.writeText("3188406");alert("Till number copied: 3188406")}catch(e){prompt("Copy this Till number","3188406")}};
+$("themeButton").onclick=()=>{document.body.classList.toggle("light");localStorage.setItem("mathukuTheme",document.body.classList.contains("light")?"light":"dark")};
+if(localStorage.getItem("mathukuTheme")==="light")document.body.classList.add("light");
+if("serviceWorker"in navigator)window.addEventListener("load",()=>navigator.serviceWorker.register("./service-worker.js").catch(console.warn));
 </script>
-</body>
-</html>
+</body></html>
