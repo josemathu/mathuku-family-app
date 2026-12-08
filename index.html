@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -7,413 +6,160 @@
 <meta name="theme-color" content="#080808">
 <meta name="description" content="Mathuku Family - United in Love, Strengthened by Faith">
 <title>Mathuku Family</title>
-
 <link rel="manifest" href="./manifest.json">
-<link rel="icon" type="image/png" href="./mathuku-icon-192(1).png">
-<link rel="apple-touch-icon" href="./mathuku-icon-192(1).png">
-
+<link rel="icon" type="image/png" href="./mathuku-logo.png">
 <style>
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: Arial, sans-serif;
-  background: #f7f7f7;
-  color: #171717;
-}
-
-header {
-  background: #080808;
-  color: white;
-  padding: 22px 18px;
-  border-bottom: 3px solid #d6a632;
-}
-
-.brand {
-  color: #e6b947;
-  font-size: 25px;
-  font-weight: bold;
-}
-
-.motto {
-  font-size: 11px;
-  margin-top: 6px;
-  color: #eee;
-  letter-spacing: 1px;
-}
-
-.auth-area {
-  background: white;
-  margin: 18px;
-  padding: 20px;
-  border-radius: 12px;
-  text-align: center;
-  border: 1px solid #e5e5e5;
-}
-
-.auth-area h2 {
-  margin-bottom: 10px;
-}
-
-.auth-area p {
-  font-size: 13px;
-  color: #666;
-  margin-bottom: 15px;
-  line-height: 1.5;
-}
-
-.auth-button {
-  width: 100%;
-  padding: 13px;
-  border: none;
-  border-radius: 8px;
-  background: #d6a632;
-  color: #080808;
-  font-weight: bold;
-  font-size: 14px;
-  cursor: pointer;
-  margin-top: 8px;
-}
-
-.auth-button:disabled {
-  opacity: 0.6;
-  cursor: wait;
-}
-
-#authStatus {
-  font-size: 13px;
-  margin-top: 12px;
-  color: #555;
-  overflow-wrap: anywhere;
-  line-height: 1.5;
-}
-
-.welcome {
-  background: linear-gradient(135deg,#111,#292015);
-  color: white;
-  margin: 18px;
-  padding: 25px 20px;
-  border-radius: 15px;
-  border: 1px solid #b88b2c;
-}
-
-.welcome h2 {
-  color: #f1c65b;
-  margin-bottom: 10px;
-}
-
-.welcome p {
-  line-height: 1.6;
-  font-size: 14px;
-}
-
-main {
-  padding: 0 18px 30px;
-}
-
-.section-title {
-  margin: 25px 0 15px;
-  font-size: 19px;
-}
-
-.dashboard {
-  display: grid;
-  grid-template-columns: repeat(2,1fr);
-  gap: 13px;
-}
-
-.card {
-  background: white;
-  padding: 20px 12px;
-  border-radius: 12px;
-  text-align: center;
-  border: 1px solid #e5e5e5;
-  box-shadow: 0 2px 7px #0000000a;
-  cursor: pointer;
-}
-
-.card .emoji {
-  font-size: 29px;
-  margin-bottom: 10px;
-}
-
-.card h3 {
-  font-size: 14px;
-  margin-bottom: 6px;
-}
-
-.card p {
-  color: #777;
-  font-size: 11px;
-}
-
-.card:active {
-  border-color: #d6a632;
-}
-
-.notice {
-  background: white;
-  padding: 17px;
-  border-radius: 12px;
-  margin-top: 14px;
-  border-left: 4px solid #d6a632;
-}
-
-.notice p {
-  color: #666;
-  font-size: 13px;
-  margin-top: 7px;
-  line-height: 1.5;
-}
-
-.member-input {
-  width: 100%;
-  padding: 12px;
-  margin-top: 10px;
-  border: 1px solid #ddd;
-  border-radius: 7px;
-  font-size: 15px;
-  background: white;
-}
-
-.member-label {
-  display: block;
-  margin-top: 15px;
-  font-weight: bold;
-  font-size: 14px;
-}
-
-.install-area {
-  text-align: center;
-  padding: 10px 18px 25px;
-}
-
-.install-button {
-  background: #d6a632;
-  color: #080808;
-  border: none;
-  border-radius: 8px;
-  padding: 13px 22px;
-  font-weight: bold;
-  font-size: 14px;
-  cursor: pointer;
-}
-
-footer {
-  background: #080808;
-  color: #bbb;
-  text-align: center;
-  padding: 22px 12px;
-  font-size: 12px;
-}
-
-.gold {
-  color: #d6a632;
-}
+:root{--gold:#d6ad45;--dark:#080808;--panel:#171717;--muted:#bdb6a6;--line:#3b3322}
+*{box-sizing:border-box}
+body{margin:0;background:#0b0b0b;color:#f7f3e9;font-family:Arial,sans-serif;font-size:16px;line-height:1.5}
+header{background:#050505;border-bottom:2px solid var(--gold);padding:20px 16px;text-align:center}
+header h1{margin:0;color:var(--gold);font-size:27px}
+header p{margin:5px 0 0;color:#ddd}
+main{max-width:900px;margin:auto;padding:16px}
+.panel,.section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;margin:16px 0}
+h2,h3{color:var(--gold);margin-top:0}
+h2{font-size:22px}
+h3{font-size:18px}
+p{margin:8px 0}
+.small{color:var(--muted);font-size:14px}
+input,select,textarea{display:block;width:100%;padding:13px;margin:10px 0;background:#090909;color:#fff;border:1px solid #66552e;border-radius:8px;font-size:16px}
+textarea{min-height:90px;resize:vertical}
+button,.btn{display:inline-block;background:var(--gold);color:#111;border:0;border-radius:8px;padding:12px 16px;font-size:15px;font-weight:bold;text-decoration:none;margin:5px 4px 5px 0;cursor:pointer}
+button.secondary,.btn.secondary{background:#333;color:#fff;border:1px solid #666}
+button.danger{background:#8d2929;color:white}
+button:disabled{opacity:.55}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:15px 0}
+nav button{margin:0;min-height:48px}
+.section{display:none}
+.section.active{display:block}
+.item{border:1px solid #51452b;border-radius:10px;padding:13px;margin:12px 0;background:#101010}
+.item strong{color:#f0d58c}
+.actions{margin-top:9px}
+.actions button{font-size:13px;padding:9px 12px}
+a{color:#f0d58c;overflow-wrap:anywhere}
+hr{border:0;border-top:1px solid #51452b;margin:16px 0}
+#status{padding:10px;border-radius:8px;background:#252116;color:#f2d88f;margin:10px 0}
+.gallery-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.gallery-grid img{width:100%;height:150px;object-fit:cover;border-radius:8px;border:1px solid #65552d}
+.hidden{display:none!important}
+footer{text-align:center;color:#aaa;padding:24px 10px;font-size:13px}
+@media(min-width:650px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
-
 <body>
-
 <header>
-  <div class="brand">MATHUKU FAMILY</div>
-  <div class="motto">UNITED IN LOVE • STRENGTHENED BY FAITH</div>
+  <h1>Mathuku Family</h1>
+  <p>United in Love, Strengthened by Faith</p>
 </header>
-
-<section class="auth-area">
-  <h2>Family Member Sign In</h2>
-  <p>Sign in with your Google account to continue to Mathuku Family.</p>
-
-  <button id="googleButton" class="auth-button">
-    Sign in with Google
-  </button>
-
-  <button id="signOutButton" class="auth-button" hidden>
-    Sign Out
-  </button>
-
-  <div id="authStatus">Checking sign-in status...</div>
-</section>
-
-<section class="welcome">
-  <h2>Welcome to Our Family ❤️</h2>
-  <p>
-    A place where family connects, supports one another,
-    shares memories and grows together in love and faith.
-  </p>
-</section>
-
 <main>
-  <h2 class="section-title">Family Dashboard</h2>
-
-  <div class="dashboard">
-
-    <div class="card" onclick="openSection('Family Members')">
-      <div class="emoji">👨‍👩‍👧‍👦</div>
-      <h3>Family Members</h3>
-      <p>Our family directory</p>
-    </div>
-
-    <div class="card" onclick="openSection('Family Events')">
-      <div class="emoji">📅</div>
-      <h3>Family Events</h3>
-      <p>Meetings and ceremonies</p>
-    </div>
-
-    <div class="card" onclick="openSection('Contributions')">
-      <div class="emoji">💰</div>
-      <h3>Contributions</h3>
-      <p>Family support and giving</p>
-    </div>
-
-    <div class="card" onclick="openSection('Announcements')">
-      <div class="emoji">📢</div>
-      <h3>Announcements</h3>
-      <p>Important family updates</p>
-    </div>
-
-    <div class="card" onclick="openSection('Family Chat')">
-      <div class="emoji">💬</div>
-      <h3>Family Chat</h3>
-      <p>Connect with relatives</p>
-    </div>
-
-    <div class="card" onclick="openSection('Family Gallery')">
-      <div class="emoji">📸</div>
-      <h3>Family Gallery</h3>
-      <p>Photos and memories</p>
-    </div>
-
-  </div>
-
-  <!-- FAMILY MEMBERS SECTION -->
-
-  <section id="familyMembersSection" style="display:none; margin-top:25px;">
-
-    <h2 class="section-title">👨‍👩‍👧‍👦 Family Members</h2>
-
-    <div class="notice">
-      <h3>Add Family Member</h3>
-
-      <input
-        id="memberName"
-        class="member-input"
-        type="text"
-        placeholder="Full Name"
-      >
-
-      <input
-        id="memberPhone"
-        class="member-input"
-        type="tel"
-        placeholder="Phone Number"
-      >
-
-      <select id="memberRelation" class="member-input">
-        <option value="">Select Relationship</option>
-        <option>Brother</option>
-        <option>Sister</option>
-        <option>Husband</option>
-        <option>Wife</option>
-        <option>Son</option>
-        <option>Daughter</option>
-        <option>Child</option>
-        <option>Grandchild</option>
-        <option>Other Relative</option>
-      </select>
-
-      <label class="member-label">
-        Parent / Household Member
-      </label>
-
-      <select id="memberParent" class="member-input">
-        <option value="">No parent selected</option>
-      </select>
-
-      <label class="member-label">
-        Who is registering this member?
-      </label>
-
-      <select id="memberRegisteredBy" class="member-input">
-        <option value="Self">Self</option>
-        <option value="Administrator">Administrator</option>
-        <option value="Child/Relative">Child or Relative</option>
-      </select>
-
-      <button onclick="addFamilyMember()" class="auth-button">
-        Save Family Member
-      </button>
-
-      <p id="memberStatus" style="margin-top:12px;"></p>
-    </div>
-
-    <h3 style="margin-top:20px;">Family Directory</h3>
-
-    <div id="familyMembersList"></div>
-
-    <button class="auth-button" onclick="closeFamilyMembers()">
-      Close Family Members
-    </button>
-
+  <section class="panel" id="loginPanel">
+    <h2>Family Access</h2>
+    <p class="small">Sign in with your Google account to access the family app.</p>
+    <button id="loginButton" onclick="signIn()">Sign in with Google</button>
+    <button id="logoutButton" class="secondary hidden" onclick="signOutUser()">Sign out</button>
+    <div id="status">Please sign in to continue.</div>
+    <p id="signedInAs" class="small"></p>
   </section>
 
-  <h2 class="section-title">Family Noticeboard</h2>
+  <div id="appArea" class="hidden">
+    <section class="panel">
+      <h2>Family Dashboard</h2>
+      <p>Welcome to the Mathuku Family community platform.</p>
+      <nav>
+        <button onclick="openSection('membersSection')">Family Members</button>
+        <button onclick="openSection('communicationSection')">Communication</button>
+        <button onclick="openSection('gallerySection')">Gallery</button>
+        <button onclick="openSection('eventsSection')">Calendar Events</button>
+        <button onclick="openSection('announcementsSection')">Announcements</button>
+        <button onclick="openSection('contributionsSection')">Contributions</button>
+      </nav>
+    </section>
 
-  <div class="notice">
-    <strong>❤️ Together We Are Stronger</strong>
-    <p>
-      Let us remain united in love, prayer, support
-      and commitment to our family.
-    </p>
+    <section id="membersSection" class="section active">
+      <h2>Family Members</h2>
+      <p class="small">Add a family member or use Edit to correct details without deleting the record.</p>
+      <form id="memberForm">
+        <input id="memberName" placeholder="Full name" required>
+        <input id="memberPhone" type="tel" placeholder="Phone number">
+        <input id="memberRelation" placeholder="Relationship (e.g. Son, Daughter, Cousin)">
+        <input id="memberHousehold" placeholder="Parent / Household (optional)">
+        <button type="submit" id="memberSaveButton">Add Family Member</button>
+        <button type="button" class="secondary hidden" id="memberCancelButton" onclick="cancelMemberEdit()">Cancel Edit</button>
+      </form>
+      <div id="membersList"></div>
+    </section>
+
+    <section id="communicationSection" class="section">
+      <h2>Family Communication</h2>
+      <div class="item">
+        <h3>Mathuku Family WhatsApp Group</h3>
+        <p>Join the official family WhatsApp group to share updates, communicate and stay connected.</p>
+        <a class="btn" href="https://chat.whatsapp.com/ERbZNaRpjWMIFHjfvWgxSa?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Join WhatsApp Group</a>
+      </div>
+      <div class="item">
+        <h3>Stay United</h3>
+        <p>Let us communicate with love, respect and understanding as one family.</p>
+      </div>
+    </section>
+
+    <section id="gallerySection" class="section">
+      <h2>Family Gallery</h2>
+      <p class="small">Share family photos. Images are stored in the connected Firebase Storage.</p>
+      <input id="galleryFile" type="file" accept="image/*">
+      <input id="galleryCaption" placeholder="Photo caption (optional)">
+      <button onclick="uploadPhoto()">Upload Photo</button>
+      <div id="galleryList" class="gallery-grid"></div>
+    </section>
+
+    <section id="eventsSection" class="section">
+      <h2>Family Calendar & Events</h2>
+      <form id="eventForm">
+        <input id="eventTitle" placeholder="Event title" required>
+        <input id="eventDate" type="date" required>
+        <input id="eventLocation" placeholder="Location">
+        <textarea id="eventDetails" placeholder="Event details"></textarea>
+        <button type="submit">Add Calendar Event</button>
+      </form>
+      <div id="eventsList"></div>
+    </section>
+
+    <section id="announcementsSection" class="section">
+      <h2>Family Announcements</h2>
+      <form id="announcementForm">
+        <input id="announcementTitle" placeholder="Announcement title" required>
+        <textarea id="announcementDetails" placeholder="Write announcement details" required></textarea>
+        <button type="submit">Post Announcement</button>
+      </form>
+      <div id="announcementsList"></div>
+    </section>
+
+    <section id="contributionsSection" class="section">
+      <h2>Family Contributions</h2>
+      <div class="item">
+        <h3>Temporary M-Pesa Till Number</h3>
+        <p style="font-size:25px;color:#f0d58c;font-weight:bold">3188406</p>
+        <button onclick="copyTill()">Copy Till Number</button>
+        <p class="small">Please confirm the purpose and amount with the family organisers before sending. This app does not automatically verify M-Pesa payments.</p>
+      </div>
+      <form id="contributionForm">
+        <input id="contributionName" placeholder="Contributor / family name" required>
+        <input id="contributionPurpose" placeholder="Contribution purpose" required>
+        <input id="contributionPledged" type="number" min="0" step="1" placeholder="Amount pledged (KSh)" required>
+        <input id="contributionPaid" type="number" min="0" step="1" placeholder="Amount paid (KSh)" required>
+        <button type="submit">Record Contribution</button>
+      </form>
+      <div id="contributionSummary" class="item"></div>
+      <div id="contributionsList"></div>
+    </section>
   </div>
-
 </main>
-
-<div class="install-area">
-  <button id="installButton" class="install-button" hidden>
-    Install Mathuku Family App
-  </button>
-</div>
-
-<footer>
-  <p class="gold">MATHUKU FAMILY</p>
-  <p style="margin-top:8px">
-    United in Love • Strengthened by Faith
-  </p>
-  <p style="margin-top:8px">© 2026 Mathuku Family</p>
-</footer>
+<footer>Mathuku Family • United in Love, Strengthened by Faith</footer>
 
 <script type="module">
-
-import {
-  initializeApp
-} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
-
-import {
-  getAuth,
-  GoogleAuthProvider,
-  signInWithPopup,
-  setPersistence,
-  browserLocalPersistence,
-  onAuthStateChanged,
-  signOut
-} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
-
-import {
-  getFirestore,
-  collection,
-  addDoc,
-  getDocs,
-  deleteDoc,
-  doc,
-  serverTimestamp
-} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
-
-
-/* FIREBASE CONFIGURATION */
+import { initializeApp } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-app.js";
+import { getAuth, GoogleAuthProvider, signInWithPopup, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-auth.js";
+import { getFirestore, collection, addDoc, getDocs, doc, updateDoc, deleteDoc, serverTimestamp, query, orderBy } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
+import { getStorage, ref, uploadBytes, getDownloadURL, deleteObject } from "https://www.gstatic.com/firebasejs/12.6.0/firebase-storage.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",
@@ -425,476 +171,263 @@ const firebaseConfig = {
   measurementId: "G-YYKPBKDBDP"
 };
 
-
-/* START FIREBASE */
-
 const app = initializeApp(firebaseConfig);
 const auth = getAuth(app);
 const db = getFirestore(app);
+const storage = getStorage(app);
 const provider = new GoogleAuthProvider();
-
-provider.setCustomParameters({
-  prompt: "select_account"
-});
-
-
-/* PAGE ELEMENTS */
-
-const googleButton = document.getElementById("googleButton");
-const signOutButton = document.getElementById("signOutButton");
-const authStatus = document.getElementById("authStatus");
-
-let authReady = false;
-
-
-/* CHECK SIGN-IN STATUS */
-
-onAuthStateChanged(auth, user => {
-
-  authReady = true;
-
-  if (user) {
-    authStatus.textContent = "Signed in as: " + user.email;
-    googleButton.hidden = true;
-    signOutButton.hidden = false;
-  } else {
-    authStatus.textContent = "Please sign in with your Google account.";
-    googleButton.hidden = false;
-    signOutButton.hidden = true;
-  }
-
-}, error => {
-
-  console.error("Authentication status error:", error);
-
-  authReady = true;
-
-  authStatus.textContent =
-    "Authentication error: " + error.message;
-
-});
-
-
-/* GOOGLE SIGN-IN */
-
-googleButton.addEventListener("click", async () => {
-
-  googleButton.disabled = true;
-  authStatus.textContent = "Connecting to Google...";
-
-  try {
-
-    await setPersistence(auth, browserLocalPersistence);
-
-    const result = await signInWithPopup(auth, provider);
-
-    authStatus.textContent =
-      "Welcome " + result.user.email;
-
-  } catch (error) {
-
-    console.error("Google sign-in error:", error);
-
-    authStatus.textContent =
-      "Sign-in error: " + error.code + " - " + error.message;
-
-  } finally {
-
-    googleButton.disabled = false;
-
-  }
-
-});
-
-
-/* SIGN OUT */
-
-signOutButton.addEventListener("click", async () => {
-
-  signOutButton.disabled = true;
-
-  try {
-
-    await signOut(auth);
-
-    authStatus.textContent = "You have signed out.";
-
-  } catch (error) {
-
-    authStatus.textContent =
-      "Sign-out error: " + error.message;
-
-  } finally {
-
-    signOutButton.disabled = false;
-
-  }
-
-});
-
-
-/* ADD FAMILY MEMBER */
-
-window.addFamilyMember = async function() {
-
-  if (!auth.currentUser) {
-    alert("Please sign in first.");
-    return;
-  }
-
-  const name =
-    document.getElementById("memberName").value.trim();
-
-  const phone =
-    document.getElementById("memberPhone").value.trim();
-
-  const relation =
-    document.getElementById("memberRelation").value;
-
-  const parentId =
-    document.getElementById("memberParent").value;
-
-  const registeredBy =
-    document.getElementById("memberRegisteredBy").value;
-
-  const status =
-    document.getElementById("memberStatus");
-
-
-  if (!name || !phone || !relation) {
-
-    status.textContent =
-      "Please enter the name, phone and relationship.";
-
-    return;
-
-  }
-
-  status.textContent = "Saving family member...";
-
-  try {
-
-    await addDoc(collection(db, "familyMembers"), {
-
-      name: name,
-      phone: phone,
-      relation: relation,
-      parentId: parentId,
-      registeredBy: registeredBy,
-      addedBy: auth.currentUser.uid,
-      createdAt: serverTimestamp()
-
-    });
-
-
-    document.getElementById("memberName").value = "";
-    document.getElementById("memberPhone").value = "";
-    document.getElementById("memberRelation").value = "";
-    document.getElementById("memberParent").value = "";
-    document.getElementById("memberRegisteredBy").value = "Self";
-
-    status.textContent =
-      "Family member saved successfully!";
-
-    await loadFamilyMembers();
-
-  } catch (error) {
-
-    console.error("Save member error:", error);
-
-    status.textContent =
-      "Error saving: " + error.message;
-
-  }
-
+let currentUser = null;
+let editingMemberId = null;
+
+const $ = id => document.getElementById(id);
+const safe = value => String(value ?? "").replace(/[&<>"']/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[ch]));
+const showStatus = message => $("status").textContent = message;
+const requireUser = () => {
+  if (!currentUser) { alert("Please sign in first."); return false; }
+  return true;
 };
 
-
-/* LOAD FAMILY MEMBERS */
-
-window.loadFamilyMembers = async function() {
-
-  const list =
-    document.getElementById("familyMembersList");
-
-  const parentSelect =
-    document.getElementById("memberParent");
-
-  list.textContent = "Loading family members...";
-
-  try {
-
-    const snapshot =
-      await getDocs(collection(db, "familyMembers"));
-
-    const members = snapshot.docs.map(memberDoc => ({
-
-      id: memberDoc.id,
-      ...memberDoc.data()
-
-    }));
-
-
-    /* FILL PARENT DROPDOWN */
-
-    parentSelect.replaceChildren();
-
-    const emptyOption = document.createElement("option");
-
-    emptyOption.value = "";
-    emptyOption.textContent = "No parent selected";
-
-    parentSelect.appendChild(emptyOption);
-
-
-    members.forEach(member => {
-
-      const option = document.createElement("option");
-
-      option.value = member.id;
-      option.textContent =
-        member.name || "Unnamed member";
-
-      parentSelect.appendChild(option);
-
-    });
-
-
-    /* SHOW FAMILY DIRECTORY */
-
-    list.replaceChildren();
-
-    if (members.length === 0) {
-
-      list.textContent = "No family members added yet.";
-
-      return;
-
-    }
-
-
-    const memberNames = {};
-
-    members.forEach(member => {
-
-      memberNames[member.id] =
-        member.name || "Unnamed member";
-
-    });
-
-
-    members.forEach(member => {
-
-      const card = document.createElement("div");
-
-      card.className = "notice";
-      card.style.marginTop = "12px";
-
-
-      const name = document.createElement("strong");
-
-      name.textContent =
-        member.name || "Unnamed member";
-
-
-      const details = document.createElement("p");
-
-      details.textContent =
-        "Phone: " + (member.phone || "Not provided") +
-        " | Relationship: " +
-        (member.relation || "Not specified");
-
-
-      const parent = document.createElement("p");
-
-      parent.style.marginTop = "6px";
-
-      parent.textContent =
-        "Parent / Household: " +
-        (member.parentId
-          ? (memberNames[member.parentId] || "Not found")
-          : "Not selected");
-
-
-      const registered = document.createElement("p");
-
-      registered.style.marginTop = "6px";
-
-      registered.textContent =
-        "Registered by: " +
-        (member.registeredBy || "Previous registration");
-
-
-      const deleteButton = document.createElement("button");
-
-      deleteButton.className = "auth-button";
-      deleteButton.textContent = "Delete Member";
-
-
-      deleteButton.addEventListener("click", async () => {
-
-        if (!confirm("Are you sure you want to delete this member?")) {
-          return;
-        }
-
-        try {
-
-          await deleteDoc(
-            doc(db, "familyMembers", member.id)
-          );
-
-          await loadFamilyMembers();
-
-        } catch (error) {
-
-          alert(
-            "Could not delete member: " + error.message
-          );
-
-        }
-
-      });
-
-
-      card.append(
-        name,
-        details,
-        parent,
-        registered,
-        deleteButton
-      );
-
-      list.appendChild(card);
-
-    });
-
-  } catch (error) {
-
-    console.error("Load members error:", error);
-
-    list.textContent =
-      "Error loading members: " + error.message;
-
-  }
-
+window.signIn = async () => {
+  try { await signInWithPopup(auth, provider); }
+  catch (e) { showStatus("Sign-in error: " + e.message); }
+};
+window.signOutUser = async () => {
+  try { await signOut(auth); }
+  catch (e) { showStatus("Sign-out error: " + e.message); }
 };
 
-
-/* CLOSE FAMILY MEMBERS */
-
-window.closeFamilyMembers = function() {
-
-  document.getElementById("familyMembersSection")
-    .style.display = "none";
-
-};
-
-
-/* OPEN DASHBOARD SECTIONS */
-
-window.openSection = function(section) {
-
-  if (!auth.currentUser) {
-
-    alert("Please sign in first.");
-
-    return;
-
-  }
-
-  if (section === "Family Members") {
-
-    document.getElementById("familyMembersSection")
-      .style.display = "block";
-
-    window.loadFamilyMembers();
-
-    document.getElementById("familyMembersSection")
-      .scrollIntoView({
-        behavior: "smooth"
-      });
-
-  } else {
-
-    alert(section + " section coming soon!");
-
-  }
-
-};
-
-
-/* FIREBASE CONNECTION CHECK */
-
-setTimeout(() => {
-
-  if (!authReady) {
-
-    authStatus.textContent =
-      "Unable to connect to Firebase. Please refresh and try again.";
-
-  }
-
-}, 10000);
-
-</script>
-
-
-<script>
-
-/* INSTALL APP */
-
-let installPrompt;
-
-const installButton =
-  document.getElementById("installButton");
-
-window.addEventListener("beforeinstallprompt", event => {
-
-  event.preventDefault();
-
-  installPrompt = event;
-
-  installButton.hidden = false;
-
+onAuthStateChanged(auth, async user => {
+  currentUser = user;
+  $("appArea").classList.toggle("hidden", !user);
+  $("loginButton").classList.toggle("hidden", !!user);
+  $("logoutButton").classList.toggle("hidden", !user);
+  $("signedInAs").textContent = user ? "Signed in as: " + user.email : "";
+  showStatus(user ? "You are signed in." : "Please sign in to continue.");
+  if (user) await refreshAll();
 });
 
+window.openSection = id => {
+  document.querySelectorAll(".section").forEach(section => section.classList.remove("active"));
+  const target = $(id);
+  if (target) target.classList.add("active");
+  if (id === "membersSection") loadMembers();
+  if (id === "gallerySection") loadGallery();
+  if (id === "eventsSection") loadEvents();
+  if (id === "announcementsSection") loadAnnouncements();
+  if (id === "contributionsSection") loadContributions();
+};
 
-installButton.addEventListener("click", async () => {
-
-  if (!installPrompt) return;
-
-  installPrompt.prompt();
-
-  await installPrompt.userChoice;
-
-  installPrompt = null;
-
-  installButton.hidden = true;
-
-});
-
-
-/* REGISTER SERVICE WORKER */
-
-if ("serviceWorker" in navigator) {
-
-  window.addEventListener("load", () => {
-
-    navigator.serviceWorker.register("./service-worker.js")
-
-      .then(() => {
-        console.log("Mathuku Family is ready");
-      })
-
-      .catch(error => {
-        console.error("Service worker error:", error);
-      });
-
-  });
-
+async function refreshAll() {
+  await Promise.all([loadMembers(), loadGallery(), loadEvents(), loadAnnouncements(), loadContributions()]);
 }
 
-</script>
+async function readCollection(name) {
+  const snap = await getDocs(collection(db, name));
+  return snap.docs.map(d => ({id:d.id, ...d.data()}));
+}
+function recordActions(collectionName, item, reloadName) {
+  return `<div class="actions"><button class="secondary" onclick="editRecord('${collectionName}','${item.id}')">Edit</button><button class="danger" onclick="removeRecord('${collectionName}','${item.id}')">Delete</button></div>`;
+}
+window.removeRecord = async (collectionName, id) => {
+  if (!requireUser()) return;
+  if (!confirm("Are you sure you want to delete this record? This cannot be undone.")) return;
+  try {
+    await deleteDoc(doc(db, collectionName, id));
+    await refreshAll();
+    alert("Record deleted.");
+  } catch(e) { alert("Could not delete record: " + e.message); }
+};
 
+$("memberForm").addEventListener("submit", async e => {
+  e.preventDefault(); if (!requireUser()) return;
+  const data = {
+    name:$("memberName").value.trim(),
+    phone:$("memberPhone").value.trim(),
+    relation:$("memberRelation").value.trim(),
+    parentId:$("memberHousehold").value.trim(),
+    registeredBy:currentUser.email,
+    updatedAt:serverTimestamp()
+  };
+  if (!data.name) return alert("Please enter the member's name.");
+  try {
+    if (editingMemberId) {
+      await updateDoc(doc(db,"familyMembers",editingMemberId), data);
+      alert("Family member details updated.");
+    } else {
+      data.createdAt = serverTimestamp();
+      data.addedBy = currentUser.email;
+      await addDoc(collection(db,"familyMembers"), data);
+      alert("Family member added.");
+    }
+    cancelMemberEdit();
+    await loadMembers();
+  } catch(err) { alert("Could not save family member: " + err.message); }
+});
+
+window.startMemberEditById = async id => {
+  if (!requireUser()) return;
+  try {
+    const items = await readCollection("familyMembers");
+    const member = items.find(item => item.id === id);
+    if (!member) return alert("Family member not found.");
+    editingMemberId = member.id;
+    $("memberName").value = member.name || "";
+    $("memberPhone").value = member.phone || "";
+    $("memberRelation").value = member.relation || "";
+    $("memberHousehold").value = member.parentId || member.household || "";
+    $("memberSaveButton").textContent = "Save Member Changes";
+    $("memberCancelButton").classList.remove("hidden");
+    $("memberName").focus();
+  } catch (e) { alert("Could not open member details: " + e.message); }
+};
+window.cancelMemberEdit = () => {
+  editingMemberId = null;
+  $("memberForm").reset();
+  $("memberSaveButton").textContent = "Add Family Member";
+  $("memberCancelButton").classList.add("hidden");
+};
+async function loadMembers() {
+  if (!currentUser) return;
+  try {
+    const items = await readCollection("familyMembers");
+    $("membersList").innerHTML = items.length ? items.map(m => `<div class="item"><strong>${safe(m.name || "Unnamed member")}</strong><p>Phone: ${safe(m.phone || "Not provided")}</p><p>Relationship: ${safe(m.relation || "Not provided")}</p><p>Household: ${safe(m.parentId || m.household || "Not provided")}</p><div class="actions"><button class="secondary" onclick="startMemberEditById('${m.id}')">Edit Details</button><button class="danger" onclick="removeRecord('familyMembers','${m.id}')">Delete</button></div></div>`).join("") : "<p>No family members added yet.</p>";
+  } catch(e) { $("membersList").textContent = "Could not load members: " + e.message; }
+}
+
+window.uploadPhoto = async () => {
+  if (!requireUser()) return;
+  const file = $("galleryFile").files[0];
+  if (!file) return alert("Choose a photo first.");
+  if (!file.type.startsWith("image/")) return alert("Please select an image.");
+  if (file.size > 5 * 1024 * 1024) return alert("Please choose an image smaller than 5 MB.");
+  try {
+    const path = "familyGallery/" + Date.now() + "_" + file.name.replace(/[^a-zA-Z0-9._-]/g,"_");
+    const storageRef = ref(storage,path);
+    await uploadBytes(storageRef,file);
+    const url = await getDownloadURL(storageRef);
+    await addDoc(collection(db,"familyGallery"), {url,path,caption:$("galleryCaption").value.trim(),uploadedBy:currentUser.email,createdAt:serverTimestamp()});
+    $("galleryFile").value = ""; $("galleryCaption").value = "";
+    await loadGallery(); alert("Photo uploaded.");
+  } catch(e) { alert("Photo upload failed. Check that Firebase Storage is enabled and its rules allow signed-in uploads. Details: " + e.message); }
+};
+async function loadGallery() {
+  if (!currentUser) return;
+  try {
+    const items = await readCollection("familyGallery");
+    $("galleryList").innerHTML = items.length ? items.map(g => `<div class="item"><img src="${safe(g.url)}" alt="Family photo"><p>${safe(g.caption || "Family moment")}</p><button class="danger" onclick="removePhoto('${g.id}','${safe(g.path || "")}')">Delete Photo</button></div>`).join("") : "<p>No photos uploaded yet.</p>";
+  } catch(e) { $("galleryList").textContent = "Could not load gallery: " + e.message; }
+}
+window.removePhoto = async (id,path) => {
+  if (!requireUser() || !confirm("Delete this photo?")) return;
+  try {
+    if (path) { try { await deleteObject(ref(storage,path)); } catch(storageError) { console.warn(storageError); } }
+    await deleteDoc(doc(db,"familyGallery",id));
+    await loadGallery();
+  } catch(e) { alert("Could not delete photo: " + e.message); }
+};
+
+$("eventForm").addEventListener("submit", async e => {
+  e.preventDefault(); if (!requireUser()) return;
+  try {
+    await addDoc(collection(db,"familyEvents"), {
+      title:$("eventTitle").value.trim(), date:$("eventDate").value,
+      location:$("eventLocation").value.trim(), details:$("eventDetails").value.trim(),
+      createdBy:currentUser.email, createdAt:serverTimestamp()
+    });
+    $("eventForm").reset(); await loadEvents(); alert("Event added.");
+  } catch(err) { alert("Could not add event: " + err.message); }
+});
+async function loadEvents() {
+  if (!currentUser) return;
+  try {
+    const items = await readCollection("familyEvents");
+    items.sort((a,b) => String(a.date || "").localeCompare(String(b.date || "")));
+    $("eventsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.title)}</strong><p>Date: ${safe(x.date || "Not set")}</p><p>Location: ${safe(x.location || "Not set")}</p><p>${safe(x.details || "")}</p>${recordActions("familyEvents",x)}</div>`).join("") : "<p>No calendar events yet.</p>";
+  } catch(e) { $("eventsList").textContent = "Could not load events: " + e.message; }
+}
+
+$("announcementForm").addEventListener("submit", async e => {
+  e.preventDefault(); if (!requireUser()) return;
+  try {
+    await addDoc(collection(db,"familyAnnouncements"), {
+      title:$("announcementTitle").value.trim(), details:$("announcementDetails").value.trim(),
+      createdBy:currentUser.email, createdAt:serverTimestamp()
+    });
+    $("announcementForm").reset(); await loadAnnouncements(); alert("Announcement posted.");
+  } catch(err) { alert("Could not post announcement: " + err.message); }
+});
+async function loadAnnouncements() {
+  if (!currentUser) return;
+  try {
+    const items = await readCollection("familyAnnouncements");
+    items.sort((a,b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+    $("announcementsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.title)}</strong><p>${safe(x.details)}</p><p class="small">Posted by ${safe(x.createdBy || "Family member")}</p>${recordActions("familyAnnouncements",x)}</div>`).join("") : "<p>No announcements yet.</p>";
+  } catch(e) { $("announcementsList").textContent = "Could not load announcements: " + e.message; }
+}
+
+$("contributionForm").addEventListener("submit", async e => {
+  e.preventDefault(); if (!requireUser()) return;
+  const pledged = Number($("contributionPledged").value), paid = Number($("contributionPaid").value);
+  if (pledged < 0 || paid < 0 || paid > pledged) return alert("Amounts must be zero or more, and paid cannot exceed pledged.");
+  try {
+    await addDoc(collection(db,"familyContributions"), {
+      name:$("contributionName").value.trim(), purpose:$("contributionPurpose").value.trim(),
+      pledged, paid, balance:pledged-paid, recordedBy:currentUser.email, createdAt:serverTimestamp()
+    });
+    $("contributionForm").reset(); await loadContributions(); alert("Contribution recorded.");
+  } catch(err) { alert("Could not record contribution: " + err.message); }
+});
+async function loadContributions() {
+  if (!currentUser) return;
+  try {
+    const items = await readCollection("familyContributions");
+    const pledged = items.reduce((s,x)=>s+Number(x.pledged||0),0);
+    const paid = items.reduce((s,x)=>s+Number(x.paid||0),0);
+    $("contributionSummary").innerHTML = `<strong>Contribution Summary</strong><p>Total pledged: KSh ${pledged.toLocaleString()}</p><p>Total paid: KSh ${paid.toLocaleString()}</p><p>Outstanding: KSh ${(pledged-paid).toLocaleString()}</p>`;
+    $("contributionsList").innerHTML = items.length ? items.map(x => `<div class="item"><strong>${safe(x.name)}</strong><p>Purpose: ${safe(x.purpose)}</p><p>Pledged: KSh ${Number(x.pledged||0).toLocaleString()}</p><p>Paid: KSh ${Number(x.paid||0).toLocaleString()}</p><p>Balance: KSh ${Number(x.balance ?? (Number(x.pledged||0)-Number(x.paid||0))).toLocaleString()}</p>${recordActions("familyContributions",x)}</div>`).join("") : "<p>No contributions recorded yet.</p>";
+  } catch(e) { $("contributionsList").textContent = "Could not load contributions: " + e.message; }
+}
+
+window.editRecord = async (collectionName,id) => {
+  if (!requireUser()) return;
+  try {
+    const items = await readCollection(collectionName);
+    const item = items.find(x => x.id === id);
+    if (!item) return alert("Record not found.");
+    if (collectionName === "familyEvents") {
+      const title = prompt("Event title:",item.title || ""); if (title === null) return;
+      const date = prompt("Event date (YYYY-MM-DD):",item.date || ""); if (date === null) return;
+      const location = prompt("Event location:",item.location || ""); if (location === null) return;
+      const details = prompt("Event details:",item.details || ""); if (details === null) return;
+      await updateDoc(doc(db,collectionName,id),{title:title.trim(),date:date.trim(),location:location.trim(),details:details.trim(),updatedAt:serverTimestamp()});
+      await loadEvents();
+    } else if (collectionName === "familyAnnouncements") {
+      const title = prompt("Announcement title:",item.title || ""); if (title === null) return;
+      const details = prompt("Announcement details:",item.details || ""); if (details === null) return;
+      await updateDoc(doc(db,collectionName,id),{title:title.trim(),details:details.trim(),updatedAt:serverTimestamp()});
+      await loadAnnouncements();
+    } else if (collectionName === "familyContributions") {
+      const name = prompt("Contributor name:",item.name || ""); if (name === null) return;
+      const purpose = prompt("Contribution purpose:",item.purpose || ""); if (purpose === null) return;
+      const pledgedText = prompt("Amount pledged (KSh):",String(item.pledged ?? 0)); if (pledgedText === null) return;
+      const paidText = prompt("Amount paid (KSh):",String(item.paid ?? 0)); if (paidText === null) return;
+      const pledged = Number(pledgedText), paid = Number(paidText);
+      if (!Number.isFinite(pledged) || !Number.isFinite(paid) || pledged < 0 || paid < 0 || paid > pledged) return alert("Please enter valid amounts. Paid cannot exceed pledged.");
+      await updateDoc(doc(db,collectionName,id),{name:name.trim(),purpose:purpose.trim(),pledged,paid,balance:pledged-paid,updatedAt:serverTimestamp()});
+      await loadContributions();
+    }
+    alert("Record updated successfully.");
+  } catch(e) { alert("Could not update record: " + e.message); }
+};
+
+window.copyTill = async () => {
+  try { await navigator.clipboard.writeText("3188406"); alert("Till number copied: 3188406"); }
+  catch(e) { prompt("Copy this Till number:", "3188406"); }
+};
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(err => console.log("Service worker:",err)));
+}
+</script>
 </body>
 </html>
