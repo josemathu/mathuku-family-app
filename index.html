@@ -210,8 +210,14 @@ import {getAuth,GoogleAuthProvider,signInWithPopup,onAuthStateChanged,signOut} f
 import {getFirestore,collection,addDoc,getDocs,getDoc,doc,setDoc,updateDoc,deleteDoc,serverTimestamp,query,orderBy,onSnapshot,enableIndexedDbPersistence} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-firestore.js";
 import {getStorage,ref,uploadBytes,getDownloadURL,deleteObject} from "https://www.gstatic.com/firebasejs/12.6.0/firebase-storage.js";
 
-const firebaseConfig={apiKey:"AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEc",authDomain:"mathuku-family-2610.firebaseapp.com",projectId:"mathuku-family-2610",storageBucket:"mathuku-family-2610.firebasestorage.app",messagingSenderId:"375784553294",appId:"1:375784553294:web:a5afdbc3e606c5bc7c7c1f",measurementId:"G-YYKPBKDBDP"};
-const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),storage=getStorage(app),provider=new GoogleAuthProvider();
+const firebaseConfig = {
+  apiKey: "AIzaSyAfjyRLX6ekROdcwtNYTibYYhXcx4wFEoM",
+  authDomain: "mathuku-family-2610.firebaseapp.com",
+  projectId: "mathuku-family-2610",
+  storageBucket: "mathuku-family-2610.firebasestorage.app",
+  messagingSenderId: "375784553294",
+  appId: "1:375784553294:web:a5afdbc3e606c5bc7c7c1f"
+};const app=initializeApp(firebaseConfig),auth=getAuth(app),db=getFirestore(app),storage=getStorage(app),provider=new GoogleAuthProvider();
 const ADMIN_EMAIL="xtremtech1@gmail.com";
 let currentUser=null,isAdmin=false,isApproved=false,editingMemberId=null,chatUnsubscribe=null,familyDirectory=[];
 const $=id=>document.getElementById(id),esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
